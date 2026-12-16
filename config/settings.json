@@ -1,0 +1,22 @@
+{
+  "llama_server": "D:/llama.cpp/llama-server.exe",
+  "model": "D:/llama.cpp/models/gemma-4-12b-it-QAT-Q4_0.gguf",
+  "mmproj": "",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "ctx_size": 24576,
+  "n_gpu_layers": 99,
+  "parallel": 1,
+  "flash_attn": true,
+  "cache_type_k": "q8_0",
+  "cache_type_v": "q8_0",
+  "alias": "gemma4-12b",
+    "extra_args": [
+    "-n",
+    "-1",
+    "--repeat-penalty",
+    "1.15",
+    "--repeat-last-n",
+    "256"
+  ]
+}

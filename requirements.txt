@@ -1,0 +1,4 @@
+docling
+rdkit
+requests
+PyYAML
