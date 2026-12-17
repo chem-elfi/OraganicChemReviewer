@@ -4,19 +4,22 @@
   "mmproj": "",
   "host": "127.0.0.1",
   "port": 8080,
-  "ctx_size": 24576,
+  "ctx_size": 32768,
   "n_gpu_layers": 99,
   "parallel": 1,
   "flash_attn": true,
   "cache_type_k": "q8_0",
   "cache_type_v": "q8_0",
   "alias": "gemma4-12b",
-    "extra_args": [
+  "extra_args": [
     "-n",
-    "-1",
+    "8192",
     "--repeat-penalty",
-    "1.15",
+    "1.03",
     "--repeat-last-n",
-    "256"
+    "64",
+    "--temp",
+    "0.1",
+    "--jinja"
   ]
 }
