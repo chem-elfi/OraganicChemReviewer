@@ -1,3 +1,5 @@
+**РАЗМЕЩЁННАЯ В РЕПОЗИТОРИИ РУКОПИСЬ ЯВЛЯЕТСЯ ДЕМОНСТРАЦИОННЫМ ПРИМЕРОМ, РАЗМЕЩЁННЫМ С СОГЛАСИЯ АВТОРОВ ДЛЯ ТЕСТИРОВАНИЯ КОНВЕЙЕРА, ПОЭТОМУ ЕЁ ИСПОЛЬЗОВАНИЕ В ПУБЛИЧНОЙ ДЕМОНСТРАЦИИ НЕ ЗАТРАГИВАЕТ ЗАКРЫТЫЕ НЕОПУБЛИКОВАННЫЕ МАТЕРИАЛЫ.**
+
 **Unusual rearrangement in the reaction of cyclopropanated cyclopentadienes with Et****3****Al/CH****2****I****2** **in CH****2****Cl****2**
 
 *Ramazanov I.R.,* Yaroslavova A.V., Yaubasrov N.R., Dzhemilev U.M.*

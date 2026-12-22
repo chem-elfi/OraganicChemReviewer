@@ -4,7 +4,7 @@
   "name": "ramazanov2",
   "origin": {
     "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    "binary_hash": 2570942316023629120,
+    "binary_hash": 17379427284842897003,
     "filename": "ramazanov2.docx"
   },
   "furniture": {
@@ -18,13 +18,13 @@
     "self_ref": "#/body",
     "children": [
       {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
         "$ref": "#/groups/0"
-      },
-      {
-        "$ref": "#/texts/10"
-      },
-      {
-        "$ref": "#/texts/11"
       },
       {
         "$ref": "#/texts/12"
@@ -33,28 +33,34 @@
         "$ref": "#/texts/13"
       },
       {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
         "$ref": "#/groups/1"
       },
       {
         "$ref": "#/groups/2"
       },
       {
-        "$ref": "#/texts/27"
+        "$ref": "#/texts/29"
       },
       {
-        "$ref": "#/texts/28"
+        "$ref": "#/texts/30"
       },
       {
         "$ref": "#/groups/3"
       },
       {
-        "$ref": "#/texts/42"
+        "$ref": "#/texts/44"
       },
       {
         "$ref": "#/groups/4"
       },
       {
-        "$ref": "#/texts/68"
+        "$ref": "#/texts/70"
       },
       {
         "$ref": "#/pictures/0"
@@ -63,7 +69,7 @@
         "$ref": "#/groups/5"
       },
       {
-        "$ref": "#/texts/72"
+        "$ref": "#/texts/74"
       },
       {
         "$ref": "#/pictures/1"
@@ -75,7 +81,7 @@
         "$ref": "#/groups/7"
       },
       {
-        "$ref": "#/texts/136"
+        "$ref": "#/texts/138"
       },
       {
         "$ref": "#/pictures/2"
@@ -87,13 +93,13 @@
         "$ref": "#/groups/9"
       },
       {
-        "$ref": "#/texts/161"
-      },
-      {
-        "$ref": "#/texts/162"
-      },
-      {
         "$ref": "#/texts/163"
+      },
+      {
+        "$ref": "#/texts/164"
+      },
+      {
+        "$ref": "#/texts/165"
       },
       {
         "$ref": "#/groups/10"
@@ -105,19 +111,13 @@
         "$ref": "#/groups/12"
       },
       {
-        "$ref": "#/texts/315"
+        "$ref": "#/texts/317"
       },
       {
-        "$ref": "#/texts/316"
+        "$ref": "#/texts/318"
       },
       {
         "$ref": "#/groups/13"
-      },
-      {
-        "$ref": "#/texts/324"
-      },
-      {
-        "$ref": "#/texts/325"
       },
       {
         "$ref": "#/texts/326"
@@ -126,13 +126,19 @@
         "$ref": "#/texts/327"
       },
       {
+        "$ref": "#/texts/328"
+      },
+      {
+        "$ref": "#/texts/329"
+      },
+      {
         "$ref": "#/groups/14"
       },
       {
         "$ref": "#/groups/15"
       },
       {
-        "$ref": "#/texts/340"
+        "$ref": "#/texts/342"
       },
       {
         "$ref": "#/groups/16"
@@ -150,7 +156,7 @@
         "$ref": "#/groups/20"
       },
       {
-        "$ref": "#/texts/371"
+        "$ref": "#/texts/373"
       }
     ],
     "content_layer": "body",
@@ -164,12 +170,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/0"
-        },
-        {
-          "$ref": "#/texts/1"
-        },
         {
           "$ref": "#/texts/2"
         },
@@ -193,6 +193,12 @@
         },
         {
           "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
         }
       ],
       "content_layer": "body",
@@ -205,12 +211,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/14"
-        },
-        {
-          "$ref": "#/texts/15"
-        },
         {
           "$ref": "#/texts/16"
         },
@@ -237,6 +237,12 @@
         },
         {
           "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
         }
       ],
       "content_layer": "body",
@@ -250,10 +256,10 @@
       },
       "children": [
         {
-          "$ref": "#/texts/25"
+          "$ref": "#/texts/27"
         },
         {
-          "$ref": "#/texts/26"
+          "$ref": "#/texts/28"
         }
       ],
       "content_layer": "body",
@@ -266,12 +272,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/29"
-        },
-        {
-          "$ref": "#/texts/30"
-        },
         {
           "$ref": "#/texts/31"
         },
@@ -304,6 +304,12 @@
         },
         {
           "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
         }
       ],
       "content_layer": "body",
@@ -316,12 +322,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/43"
-        },
-        {
-          "$ref": "#/texts/44"
-        },
         {
           "$ref": "#/texts/45"
         },
@@ -390,6 +390,12 @@
         },
         {
           "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/69"
         }
       ],
       "content_layer": "body",
@@ -403,13 +409,13 @@
       },
       "children": [
         {
-          "$ref": "#/texts/69"
-        },
-        {
-          "$ref": "#/texts/70"
-        },
-        {
           "$ref": "#/texts/71"
+        },
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/texts/73"
         }
       ],
       "content_layer": "body",
@@ -422,12 +428,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/73"
-        },
-        {
-          "$ref": "#/texts/74"
-        },
         {
           "$ref": "#/texts/75"
         },
@@ -472,6 +472,12 @@
         },
         {
           "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
         }
       ],
       "content_layer": "body",
@@ -484,12 +490,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/90"
-        },
-        {
-          "$ref": "#/texts/91"
-        },
         {
           "$ref": "#/texts/92"
         },
@@ -621,6 +621,12 @@
         },
         {
           "$ref": "#/texts/135"
+        },
+        {
+          "$ref": "#/texts/136"
+        },
+        {
+          "$ref": "#/texts/137"
         }
       ],
       "content_layer": "body",
@@ -633,12 +639,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/137"
-        },
-        {
-          "$ref": "#/texts/138"
-        },
         {
           "$ref": "#/texts/139"
         },
@@ -659,6 +659,12 @@
         },
         {
           "$ref": "#/texts/145"
+        },
+        {
+          "$ref": "#/texts/146"
+        },
+        {
+          "$ref": "#/texts/147"
         }
       ],
       "content_layer": "body",
@@ -671,12 +677,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/146"
-        },
-        {
-          "$ref": "#/texts/147"
-        },
         {
           "$ref": "#/texts/148"
         },
@@ -715,6 +715,12 @@
         },
         {
           "$ref": "#/texts/160"
+        },
+        {
+          "$ref": "#/texts/161"
+        },
+        {
+          "$ref": "#/texts/162"
         }
       ],
       "content_layer": "body",
@@ -727,12 +733,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/164"
-        },
-        {
-          "$ref": "#/texts/165"
-        },
         {
           "$ref": "#/texts/166"
         },
@@ -819,6 +819,12 @@
         },
         {
           "$ref": "#/texts/194"
+        },
+        {
+          "$ref": "#/texts/195"
+        },
+        {
+          "$ref": "#/texts/196"
         }
       ],
       "content_layer": "body",
@@ -831,12 +837,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/195"
-        },
-        {
-          "$ref": "#/texts/196"
-        },
         {
           "$ref": "#/texts/197"
         },
@@ -950,6 +950,12 @@
         },
         {
           "$ref": "#/texts/234"
+        },
+        {
+          "$ref": "#/texts/235"
+        },
+        {
+          "$ref": "#/texts/236"
         }
       ],
       "content_layer": "body",
@@ -962,12 +968,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/235"
-        },
-        {
-          "$ref": "#/texts/236"
-        },
         {
           "$ref": "#/texts/237"
         },
@@ -1201,6 +1201,12 @@
         },
         {
           "$ref": "#/texts/314"
+        },
+        {
+          "$ref": "#/texts/315"
+        },
+        {
+          "$ref": "#/texts/316"
         }
       ],
       "content_layer": "body",
@@ -1213,12 +1219,6 @@
         "$ref": "#/body"
       },
       "children": [
-        {
-          "$ref": "#/texts/317"
-        },
-        {
-          "$ref": "#/texts/318"
-        },
         {
           "$ref": "#/texts/319"
         },
@@ -1233,6 +1233,12 @@
         },
         {
           "$ref": "#/texts/323"
+        },
+        {
+          "$ref": "#/texts/324"
+        },
+        {
+          "$ref": "#/texts/325"
         }
       ],
       "content_layer": "body",
@@ -1246,12 +1252,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/328"
-        },
-        {
-          "$ref": "#/texts/329"
-        },
-        {
           "$ref": "#/texts/330"
         },
         {
@@ -1262,6 +1262,12 @@
         },
         {
           "$ref": "#/texts/333"
+        },
+        {
+          "$ref": "#/texts/334"
+        },
+        {
+          "$ref": "#/texts/335"
         }
       ],
       "content_layer": "body",
@@ -1275,12 +1281,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/334"
-        },
-        {
-          "$ref": "#/texts/335"
-        },
-        {
           "$ref": "#/texts/336"
         },
         {
@@ -1291,6 +1291,12 @@
         },
         {
           "$ref": "#/texts/339"
+        },
+        {
+          "$ref": "#/texts/340"
+        },
+        {
+          "$ref": "#/texts/341"
         }
       ],
       "content_layer": "body",
@@ -1304,12 +1310,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/341"
-        },
-        {
-          "$ref": "#/texts/342"
-        },
-        {
           "$ref": "#/texts/343"
         },
         {
@@ -1320,6 +1320,12 @@
         },
         {
           "$ref": "#/texts/346"
+        },
+        {
+          "$ref": "#/texts/347"
+        },
+        {
+          "$ref": "#/texts/348"
         }
       ],
       "content_layer": "body",
@@ -1333,12 +1339,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/347"
-        },
-        {
-          "$ref": "#/texts/348"
-        },
-        {
           "$ref": "#/texts/349"
         },
         {
@@ -1349,6 +1349,12 @@
         },
         {
           "$ref": "#/texts/352"
+        },
+        {
+          "$ref": "#/texts/353"
+        },
+        {
+          "$ref": "#/texts/354"
         }
       ],
       "content_layer": "body",
@@ -1362,12 +1368,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/353"
-        },
-        {
-          "$ref": "#/texts/354"
-        },
-        {
           "$ref": "#/texts/355"
         },
         {
@@ -1378,6 +1378,12 @@
         },
         {
           "$ref": "#/texts/358"
+        },
+        {
+          "$ref": "#/texts/359"
+        },
+        {
+          "$ref": "#/texts/360"
         }
       ],
       "content_layer": "body",
@@ -1391,12 +1397,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/359"
-        },
-        {
-          "$ref": "#/texts/360"
-        },
-        {
           "$ref": "#/texts/361"
         },
         {
@@ -1407,6 +1407,12 @@
         },
         {
           "$ref": "#/texts/364"
+        },
+        {
+          "$ref": "#/texts/365"
+        },
+        {
+          "$ref": "#/texts/366"
         }
       ],
       "content_layer": "body",
@@ -1420,12 +1426,6 @@
       },
       "children": [
         {
-          "$ref": "#/texts/365"
-        },
-        {
-          "$ref": "#/texts/366"
-        },
-        {
           "$ref": "#/texts/367"
         },
         {
@@ -1436,6 +1436,12 @@
         },
         {
           "$ref": "#/texts/370"
+        },
+        {
+          "$ref": "#/texts/371"
+        },
+        {
+          "$ref": "#/texts/372"
         }
       ],
       "content_layer": "body",
@@ -1446,6 +1452,37 @@
   "texts": [
     {
       "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "РАЗМЕЩЁННАЯ В РЕПОЗИТОРИИ РУКОПИСЬ ЯВЛЯЕТСЯ ДЕМОНСТРАЦИОННЫМ ПРИМЕРОМ, РАЗМЕЩЁННЫМ С СОГЛАСИЯ АВТОРОВ ДЛЯ ТЕСТИРОВАНИЯ КОНВЕЙЕРА, ПОЭТОМУ ЕЁ ИСПОЛЬЗОВАНИЕ В ПУБЛИЧНОЙ ДЕМОНСТРАЦИИ НЕ ЗАТРАГИВАЕТ ЗАКРЫТЫЕ НЕОПУБЛИКОВАННЫЕ МАТЕРИАЛЫ.",
+      "text": "РАЗМЕЩЁННАЯ В РЕПОЗИТОРИИ РУКОПИСЬ ЯВЛЯЕТСЯ ДЕМОНСТРАЦИОННЫМ ПРИМЕРОМ, РАЗМЕЩЁННЫМ С СОГЛАСИЯ АВТОРОВ ДЛЯ ТЕСТИРОВАНИЯ КОНВЕЙЕРА, ПОЭТОМУ ЕЁ ИСПОЛЬЗОВАНИЕ В ПУБЛИЧНОЙ ДЕМОНСТРАЦИИ НЕ ЗАТРАГИВАЕТ ЗАКРЫТЫЕ НЕОПУБЛИКОВАННЫЕ МАТЕРИАЛЫ.",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "",
+      "text": ""
+    },
+    {
+      "self_ref": "#/texts/2",
       "parent": {
         "$ref": "#/groups/0"
       },
@@ -1464,7 +1501,7 @@
       }
     },
     {
-      "self_ref": "#/texts/1",
+      "self_ref": "#/texts/3",
       "parent": {
         "$ref": "#/groups/0"
       },
@@ -1483,7 +1520,7 @@
       }
     },
     {
-      "self_ref": "#/texts/2",
+      "self_ref": "#/texts/4",
       "parent": {
         "$ref": "#/groups/0"
       },
@@ -1493,44 +1530,6 @@
       "prov": [],
       "orig": "Al/CH",
       "text": "Al/CH",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/3",
-      "parent": {
-        "$ref": "#/groups/0"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/4",
-      "parent": {
-        "$ref": "#/groups/0"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "I",
-      "text": "I",
       "formatting": {
         "bold": true,
         "italic": false,
@@ -1567,8 +1566,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " in CH",
-      "text": " in CH",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": true,
         "italic": false,
@@ -1605,8 +1604,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": " in CH",
+      "text": " in CH",
       "formatting": {
         "bold": true,
         "italic": false,
@@ -1637,6 +1636,44 @@
     {
       "self_ref": "#/texts/10",
       "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Cl",
+      "text": "Cl",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
         "$ref": "#/body"
       },
       "children": [],
@@ -1654,7 +1691,7 @@
       }
     },
     {
-      "self_ref": "#/texts/11",
+      "self_ref": "#/texts/13",
       "parent": {
         "$ref": "#/body"
       },
@@ -1673,7 +1710,7 @@
       }
     },
     {
-      "self_ref": "#/texts/12",
+      "self_ref": "#/texts/14",
       "parent": {
         "$ref": "#/body"
       },
@@ -1692,7 +1729,7 @@
       }
     },
     {
-      "self_ref": "#/texts/13",
+      "self_ref": "#/texts/15",
       "parent": {
         "$ref": "#/body"
       },
@@ -1704,7 +1741,7 @@
       "text": ""
     },
     {
-      "self_ref": "#/texts/14",
+      "self_ref": "#/texts/16",
       "parent": {
         "$ref": "#/groups/1"
       },
@@ -1723,7 +1760,7 @@
       }
     },
     {
-      "self_ref": "#/texts/15",
+      "self_ref": "#/texts/17",
       "parent": {
         "$ref": "#/groups/1"
       },
@@ -1742,7 +1779,7 @@
       }
     },
     {
-      "self_ref": "#/texts/16",
+      "self_ref": "#/texts/18",
       "parent": {
         "$ref": "#/groups/1"
       },
@@ -1752,44 +1789,6 @@
       "prov": [],
       "orig": "Al/CH",
       "text": "Al/CH",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/17",
-      "parent": {
-        "$ref": "#/groups/1"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/18",
-      "parent": {
-        "$ref": "#/groups/1"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "I",
-      "text": "I",
       "formatting": {
         "bold": true,
         "italic": false,
@@ -1826,8 +1825,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " reagent with cyclopropanated spiro[2.4]hepta-4,6-diene and 6-substituted fulvenes in CH",
-      "text": " reagent with cyclopropanated spiro[2.4]hepta-4,6-diene and 6-substituted fulvenes in CH",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": true,
         "italic": false,
@@ -1864,6 +1863,44 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
+      "orig": " reagent with cyclopropanated spiro[2.4]hepta-4,6-diene and 6-substituted fulvenes in CH",
+      "text": " reagent with cyclopropanated spiro[2.4]hepta-4,6-diene and 6-substituted fulvenes in CH",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
       "orig": "Cl",
       "text": "Cl",
       "formatting": {
@@ -1875,7 +1912,7 @@
       }
     },
     {
-      "self_ref": "#/texts/23",
+      "self_ref": "#/texts/25",
       "parent": {
         "$ref": "#/groups/1"
       },
@@ -1894,7 +1931,7 @@
       }
     },
     {
-      "self_ref": "#/texts/24",
+      "self_ref": "#/texts/26",
       "parent": {
         "$ref": "#/groups/1"
       },
@@ -1913,7 +1950,7 @@
       }
     },
     {
-      "self_ref": "#/texts/25",
+      "self_ref": "#/texts/27",
       "parent": {
         "$ref": "#/groups/2"
       },
@@ -1932,7 +1969,7 @@
       }
     },
     {
-      "self_ref": "#/texts/26",
+      "self_ref": "#/texts/28",
       "parent": {
         "$ref": "#/groups/2"
       },
@@ -1951,7 +1988,7 @@
       }
     },
     {
-      "self_ref": "#/texts/27",
+      "self_ref": "#/texts/29",
       "parent": {
         "$ref": "#/body"
       },
@@ -1963,7 +2000,7 @@
       "text": ""
     },
     {
-      "self_ref": "#/texts/28",
+      "self_ref": "#/texts/30",
       "parent": {
         "$ref": "#/body"
       },
@@ -1982,7 +2019,7 @@
       }
     },
     {
-      "self_ref": "#/texts/29",
+      "self_ref": "#/texts/31",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -1992,44 +2029,6 @@
       "prov": [],
       "orig": "Earlier, we have found that the reaction of substituted alkylidenecyclopropanes with aluminum carbenoids in CH",
       "text": "Earlier, we have found that the reaction of substituted alkylidenecyclopropanes with aluminum carbenoids in CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/30",
-      "parent": {
-        "$ref": "#/groups/3"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/31",
-      "parent": {
-        "$ref": "#/groups/3"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2066,6 +2065,44 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
+      "orig": "Cl",
+      "text": "Cl",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
       "orig": " gives exclusively substituted spiro[2.3]hexanes due to cyclopropylmethyl-cyclobutyl rearrangement.",
       "text": " gives exclusively substituted spiro[2.3]hexanes due to cyclopropylmethyl-cyclobutyl rearrangement.",
       "formatting": {
@@ -2077,7 +2114,7 @@
       }
     },
     {
-      "self_ref": "#/texts/34",
+      "self_ref": "#/texts/36",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2096,7 +2133,7 @@
       }
     },
     {
-      "self_ref": "#/texts/35",
+      "self_ref": "#/texts/37",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2115,7 +2152,7 @@
       }
     },
     {
-      "self_ref": "#/texts/36",
+      "self_ref": "#/texts/38",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2134,7 +2171,7 @@
       }
     },
     {
-      "self_ref": "#/texts/37",
+      "self_ref": "#/texts/39",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2153,7 +2190,7 @@
       }
     },
     {
-      "self_ref": "#/texts/38",
+      "self_ref": "#/texts/40",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2172,7 +2209,7 @@
       }
     },
     {
-      "self_ref": "#/texts/39",
+      "self_ref": "#/texts/41",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2191,7 +2228,7 @@
       }
     },
     {
-      "self_ref": "#/texts/40",
+      "self_ref": "#/texts/42",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2210,7 +2247,7 @@
       }
     },
     {
-      "self_ref": "#/texts/41",
+      "self_ref": "#/texts/43",
       "parent": {
         "$ref": "#/groups/3"
       },
@@ -2229,7 +2266,7 @@
       }
     },
     {
-      "self_ref": "#/texts/42",
+      "self_ref": "#/texts/44",
       "parent": {
         "$ref": "#/body"
       },
@@ -2248,7 +2285,7 @@
       }
     },
     {
-      "self_ref": "#/texts/43",
+      "self_ref": "#/texts/45",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2267,7 +2304,7 @@
       }
     },
     {
-      "self_ref": "#/texts/44",
+      "self_ref": "#/texts/46",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2286,7 +2323,7 @@
       }
     },
     {
-      "self_ref": "#/texts/45",
+      "self_ref": "#/texts/47",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2296,44 +2333,6 @@
       "prov": [],
       "orig": "Al and CH",
       "text": "Al and CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/46",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/47",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "I",
-      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2370,8 +2369,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " at room temperature in hexane to give the product of double cyclopropanation, spiro[cyclopropane-1,5'-tricyclo[4.1.0.0",
-      "text": " at room temperature in hexane to give the product of double cyclopropanation, spiro[cyclopropane-1,5'-tricyclo[4.1.0.0",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2382,120 +2381,6 @@
     },
     {
       "self_ref": "#/texts/50",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2,4",
-      "text": "2,4",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "super"
-      }
-    },
-    {
-      "self_ref": "#/texts/51",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "]heptane] ",
-      "text": "]heptane] ",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/52",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "1",
-      "text": "1",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/53",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": ", in 88% yield over a period of 6 hours (Scheme 1). However the reaction of spiro[2.4]hepta-4,6-diene with 4 equivalents of Et",
-      "text": ", in 88% yield over a period of 6 hours (Scheme 1). However the reaction of spiro[2.4]hepta-4,6-diene with 4 equivalents of Et",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/54",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "3",
-      "text": "3",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/55",
-      "parent": {
-        "$ref": "#/groups/4"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Al and CH",
-      "text": "Al and CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/56",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2514,6 +2399,120 @@
       }
     },
     {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " at room temperature in hexane to give the product of double cyclopropanation, spiro[cyclopropane-1,5'-tricyclo[4.1.0.0",
+      "text": " at room temperature in hexane to give the product of double cyclopropanation, spiro[cyclopropane-1,5'-tricyclo[4.1.0.0",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2,4",
+      "text": "2,4",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "]heptane] ",
+      "text": "]heptane] ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "1",
+      "text": "1",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", in 88% yield over a period of 6 hours (Scheme 1). However the reaction of spiro[2.4]hepta-4,6-diene with 4 equivalents of Et",
+      "text": ", in 88% yield over a period of 6 hours (Scheme 1). However the reaction of spiro[2.4]hepta-4,6-diene with 4 equivalents of Et",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "3",
+      "text": "3",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
       "self_ref": "#/texts/57",
       "parent": {
         "$ref": "#/groups/4"
@@ -2522,8 +2521,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "I",
-      "text": "I",
+      "orig": "Al and CH",
+      "text": "Al and CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2560,8 +2559,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " at room temperature in CH",
-      "text": " at room temperature in CH",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2598,8 +2597,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": " at room temperature in CH",
+      "text": " at room temperature in CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2636,8 +2635,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " gave, after 18 hours, tricyclopropane compound ",
-      "text": " gave, after 18 hours, tricyclopropane compound ",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -2658,6 +2657,44 @@
       "orig": "2",
       "text": "2",
       "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " gave, after 18 hours, tricyclopropane compound ",
+      "text": " gave, after 18 hours, tricyclopropane compound ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
         "bold": true,
         "italic": false,
         "underline": false,
@@ -2666,7 +2703,7 @@
       }
     },
     {
-      "self_ref": "#/texts/65",
+      "self_ref": "#/texts/67",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2685,7 +2722,7 @@
       }
     },
     {
-      "self_ref": "#/texts/66",
+      "self_ref": "#/texts/68",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2704,7 +2741,7 @@
       }
     },
     {
-      "self_ref": "#/texts/67",
+      "self_ref": "#/texts/69",
       "parent": {
         "$ref": "#/groups/4"
       },
@@ -2723,7 +2760,7 @@
       }
     },
     {
-      "self_ref": "#/texts/68",
+      "self_ref": "#/texts/70",
       "parent": {
         "$ref": "#/body"
       },
@@ -2742,7 +2779,7 @@
       }
     },
     {
-      "self_ref": "#/texts/69",
+      "self_ref": "#/texts/71",
       "parent": {
         "$ref": "#/groups/5"
       },
@@ -2761,7 +2798,7 @@
       }
     },
     {
-      "self_ref": "#/texts/70",
+      "self_ref": "#/texts/72",
       "parent": {
         "$ref": "#/groups/5"
       },
@@ -2780,7 +2817,7 @@
       }
     },
     {
-      "self_ref": "#/texts/71",
+      "self_ref": "#/texts/73",
       "parent": {
         "$ref": "#/groups/5"
       },
@@ -2799,7 +2836,7 @@
       }
     },
     {
-      "self_ref": "#/texts/72",
+      "self_ref": "#/texts/74",
       "parent": {
         "$ref": "#/body"
       },
@@ -2818,7 +2855,7 @@
       }
     },
     {
-      "self_ref": "#/texts/73",
+      "self_ref": "#/texts/75",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2837,7 +2874,7 @@
       }
     },
     {
-      "self_ref": "#/texts/74",
+      "self_ref": "#/texts/76",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2856,7 +2893,7 @@
       }
     },
     {
-      "self_ref": "#/texts/75",
+      "self_ref": "#/texts/77",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2875,7 +2912,7 @@
       }
     },
     {
-      "self_ref": "#/texts/76",
+      "self_ref": "#/texts/78",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2894,7 +2931,7 @@
       }
     },
     {
-      "self_ref": "#/texts/77",
+      "self_ref": "#/texts/79",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2913,7 +2950,7 @@
       }
     },
     {
-      "self_ref": "#/texts/78",
+      "self_ref": "#/texts/80",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2932,7 +2969,7 @@
       }
     },
     {
-      "self_ref": "#/texts/79",
+      "self_ref": "#/texts/81",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2951,7 +2988,7 @@
       }
     },
     {
-      "self_ref": "#/texts/80",
+      "self_ref": "#/texts/82",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2970,7 +3007,7 @@
       }
     },
     {
-      "self_ref": "#/texts/81",
+      "self_ref": "#/texts/83",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -2989,7 +3026,7 @@
       }
     },
     {
-      "self_ref": "#/texts/82",
+      "self_ref": "#/texts/84",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -3008,7 +3045,7 @@
       }
     },
     {
-      "self_ref": "#/texts/83",
+      "self_ref": "#/texts/85",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -3027,7 +3064,7 @@
       }
     },
     {
-      "self_ref": "#/texts/84",
+      "self_ref": "#/texts/86",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -3046,7 +3083,7 @@
       }
     },
     {
-      "self_ref": "#/texts/85",
+      "self_ref": "#/texts/87",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -3056,44 +3093,6 @@
       "prov": [],
       "orig": " The subsequent hydrogen atom transfer from the methylene carbon atom and elimination of the Et",
       "text": " The subsequent hydrogen atom transfer from the methylene carbon atom and elimination of the Et",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/86",
-      "parent": {
-        "$ref": "#/groups/6"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/87",
-      "parent": {
-        "$ref": "#/groups/6"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Al(+) cation afford vinyl derivative. The cyclopropanation of this product with excess aluminum carbenoid gives tricyclopropane compound ",
-      "text": "Al(+) cation afford vinyl derivative. The cyclopropanation of this product with excess aluminum carbenoid gives tricyclopropane compound ",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3114,6 +3113,44 @@
       "orig": "2",
       "text": "2",
       "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Al(+) cation afford vinyl derivative. The cyclopropanation of this product with excess aluminum carbenoid gives tricyclopropane compound ",
+      "text": "Al(+) cation afford vinyl derivative. The cyclopropanation of this product with excess aluminum carbenoid gives tricyclopropane compound ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
         "bold": true,
         "italic": false,
         "underline": false,
@@ -3122,7 +3159,7 @@
       }
     },
     {
-      "self_ref": "#/texts/89",
+      "self_ref": "#/texts/91",
       "parent": {
         "$ref": "#/groups/6"
       },
@@ -3141,7 +3178,7 @@
       }
     },
     {
-      "self_ref": "#/texts/90",
+      "self_ref": "#/texts/92",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3160,7 +3197,7 @@
       }
     },
     {
-      "self_ref": "#/texts/91",
+      "self_ref": "#/texts/93",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3179,7 +3216,7 @@
       }
     },
     {
-      "self_ref": "#/texts/92",
+      "self_ref": "#/texts/94",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3198,7 +3235,7 @@
       }
     },
     {
-      "self_ref": "#/texts/93",
+      "self_ref": "#/texts/95",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3217,7 +3254,7 @@
       }
     },
     {
-      "self_ref": "#/texts/94",
+      "self_ref": "#/texts/96",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3236,7 +3273,7 @@
       }
     },
     {
-      "self_ref": "#/texts/95",
+      "self_ref": "#/texts/97",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3255,7 +3292,7 @@
       }
     },
     {
-      "self_ref": "#/texts/96",
+      "self_ref": "#/texts/98",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3274,7 +3311,7 @@
       }
     },
     {
-      "self_ref": "#/texts/97",
+      "self_ref": "#/texts/99",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3293,7 +3330,7 @@
       }
     },
     {
-      "self_ref": "#/texts/98",
+      "self_ref": "#/texts/100",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3312,7 +3349,7 @@
       }
     },
     {
-      "self_ref": "#/texts/99",
+      "self_ref": "#/texts/101",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3322,44 +3359,6 @@
       "prov": [],
       "orig": "Al and CH",
       "text": "Al and CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/100",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/101",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "I",
-      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3396,8 +3395,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " in CH",
-      "text": " in CH",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3434,8 +3433,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": " in CH",
+      "text": " in CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3472,8 +3471,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": ". The reaction of tetracyclic hydrocarbon ",
-      "text": ". The reaction of tetracyclic hydrocarbon ",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3484,82 +3483,6 @@
     },
     {
       "self_ref": "#/texts/108",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "4a-c",
-      "text": "4a-c",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/109",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": " with Et",
-      "text": " with Et",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/110",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "3",
-      "text": "3",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/111",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Al and CH",
-      "text": "Al and CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/112",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3578,6 +3501,82 @@
       }
     },
     {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". The reaction of tetracyclic hydrocarbon ",
+      "text": ". The reaction of tetracyclic hydrocarbon ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "4a-c",
+      "text": "4a-c",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " with Et",
+      "text": " with Et",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "3",
+      "text": "3",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
       "self_ref": "#/texts/113",
       "parent": {
         "$ref": "#/groups/7"
@@ -3586,8 +3585,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "I",
-      "text": "I",
+      "orig": "Al and CH",
+      "text": "Al and CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3624,8 +3623,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " in CH",
-      "text": " in CH",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3662,8 +3661,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": " in CH",
+      "text": " in CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3700,8 +3699,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " gave the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation ",
-      "text": " gave the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation ",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3712,82 +3711,6 @@
     },
     {
       "self_ref": "#/texts/120",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "5a-c ",
-      "text": "5a-c ",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/121",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "in good yield (Scheme 3). However, all our attempts to carry out cyclopropyl-allyl rearrangement of tetracyclic hydrocarbons ",
-      "text": "in good yield (Scheme 3). However, all our attempts to carry out cyclopropyl-allyl rearrangement of tetracyclic hydrocarbons ",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/122",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "4d,e",
-      "text": "4d,e",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/123",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": " using CH",
-      "text": " using CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/124",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3806,6 +3729,82 @@
       }
     },
     {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " gave the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation ",
+      "text": " gave the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "5a-c ",
+      "text": "5a-c ",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "in good yield (Scheme 3). However, all our attempts to carry out cyclopropyl-allyl rearrangement of tetracyclic hydrocarbons ",
+      "text": "in good yield (Scheme 3). However, all our attempts to carry out cyclopropyl-allyl rearrangement of tetracyclic hydrocarbons ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "4d,e",
+      "text": "4d,e",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
       "self_ref": "#/texts/125",
       "parent": {
         "$ref": "#/groups/7"
@@ -3814,8 +3813,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "I",
-      "text": "I",
+      "orig": " using CH",
+      "text": " using CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3852,8 +3851,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "/Et",
-      "text": "/Et",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3864,44 +3863,6 @@
     },
     {
       "self_ref": "#/texts/128",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "3",
-      "text": "3",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/129",
-      "parent": {
-        "$ref": "#/groups/7"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Al reagent in CH",
-      "text": "Al reagent in CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/130",
       "parent": {
         "$ref": "#/groups/7"
       },
@@ -3920,6 +3881,44 @@
       }
     },
     {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "/Et",
+      "text": "/Et",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "3",
+      "text": "3",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
       "self_ref": "#/texts/131",
       "parent": {
         "$ref": "#/groups/7"
@@ -3928,8 +3927,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": "Al reagent in CH",
+      "text": "Al reagent in CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -3966,8 +3965,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " with the addition of I",
-      "text": " with the addition of I",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -4004,6 +4003,44 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
+      "orig": " with the addition of I",
+      "text": " with the addition of I",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/136",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/137",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
       "orig": " were unsuccessful.",
       "text": " were unsuccessful.",
       "formatting": {
@@ -4015,7 +4052,7 @@
       }
     },
     {
-      "self_ref": "#/texts/136",
+      "self_ref": "#/texts/138",
       "parent": {
         "$ref": "#/body"
       },
@@ -4034,7 +4071,7 @@
       }
     },
     {
-      "self_ref": "#/texts/137",
+      "self_ref": "#/texts/139",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4053,7 +4090,7 @@
       }
     },
     {
-      "self_ref": "#/texts/138",
+      "self_ref": "#/texts/140",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4072,7 +4109,7 @@
       }
     },
     {
-      "self_ref": "#/texts/139",
+      "self_ref": "#/texts/141",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4091,7 +4128,7 @@
       }
     },
     {
-      "self_ref": "#/texts/140",
+      "self_ref": "#/texts/142",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4110,7 +4147,7 @@
       }
     },
     {
-      "self_ref": "#/texts/141",
+      "self_ref": "#/texts/143",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4129,7 +4166,7 @@
       }
     },
     {
-      "self_ref": "#/texts/142",
+      "self_ref": "#/texts/144",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4148,7 +4185,7 @@
       }
     },
     {
-      "self_ref": "#/texts/143",
+      "self_ref": "#/texts/145",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4167,7 +4204,7 @@
       }
     },
     {
-      "self_ref": "#/texts/144",
+      "self_ref": "#/texts/146",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4186,7 +4223,7 @@
       }
     },
     {
-      "self_ref": "#/texts/145",
+      "self_ref": "#/texts/147",
       "parent": {
         "$ref": "#/groups/8"
       },
@@ -4205,7 +4242,7 @@
       }
     },
     {
-      "self_ref": "#/texts/146",
+      "self_ref": "#/texts/148",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4224,7 +4261,7 @@
       }
     },
     {
-      "self_ref": "#/texts/147",
+      "self_ref": "#/texts/149",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4243,7 +4280,7 @@
       }
     },
     {
-      "self_ref": "#/texts/148",
+      "self_ref": "#/texts/150",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4262,7 +4299,7 @@
       }
     },
     {
-      "self_ref": "#/texts/149",
+      "self_ref": "#/texts/151",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4281,7 +4318,7 @@
       }
     },
     {
-      "self_ref": "#/texts/150",
+      "self_ref": "#/texts/152",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4300,7 +4337,7 @@
       }
     },
     {
-      "self_ref": "#/texts/151",
+      "self_ref": "#/texts/153",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4319,7 +4356,7 @@
       }
     },
     {
-      "self_ref": "#/texts/152",
+      "self_ref": "#/texts/154",
       "parent": {
         "$ref": "#/groups/9"
       },
@@ -4329,44 +4366,6 @@
       "prov": [],
       "orig": " the NBO charge of the metal atom decreases in the following order: Me",
       "text": " the NBO charge of the metal atom decreases in the following order: Me",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/153",
-      "parent": {
-        "$ref": "#/groups/9"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/154",
-      "parent": {
-        "$ref": "#/groups/9"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Al(+)*ClCH",
-      "text": "Al(+)*ClCH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -4403,8 +4402,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl (+1.91 au) > MeMg(+)*Me",
-      "text": "Cl (+1.91 au) > MeMg(+)*Me",
+      "orig": "Al(+)*ClCH",
+      "text": "Al(+)*ClCH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -4441,8 +4440,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "O (+1.57 au) > MeZn(+)*Me",
-      "text": "O (+1.57 au) > MeZn(+)*Me",
+      "orig": "Cl (+1.91 au) > MeMg(+)*Me",
+      "text": "Cl (+1.91 au) > MeMg(+)*Me",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -4479,8 +4478,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "O (+1.43 au).",
-      "text": "O (+1.43 au).",
+      "orig": "O (+1.57 au) > MeZn(+)*Me",
+      "text": "O (+1.57 au) > MeZn(+)*Me",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -4492,6 +4491,44 @@
     {
       "self_ref": "#/texts/161",
       "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/162",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "O (+1.43 au).",
+      "text": "O (+1.43 au).",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/163",
+      "parent": {
         "$ref": "#/body"
       },
       "children": [],
@@ -4502,7 +4539,7 @@
       "text": ""
     },
     {
-      "self_ref": "#/texts/162",
+      "self_ref": "#/texts/164",
       "parent": {
         "$ref": "#/body"
       },
@@ -4521,7 +4558,7 @@
       }
     },
     {
-      "self_ref": "#/texts/163",
+      "self_ref": "#/texts/165",
       "parent": {
         "$ref": "#/body"
       },
@@ -4540,7 +4577,7 @@
       }
     },
     {
-      "self_ref": "#/texts/164",
+      "self_ref": "#/texts/166",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4559,7 +4596,7 @@
       }
     },
     {
-      "self_ref": "#/texts/165",
+      "self_ref": "#/texts/167",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4578,7 +4615,7 @@
       }
     },
     {
-      "self_ref": "#/texts/166",
+      "self_ref": "#/texts/168",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4597,7 +4634,7 @@
       }
     },
     {
-      "self_ref": "#/texts/167",
+      "self_ref": "#/texts/169",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4616,7 +4653,7 @@
       }
     },
     {
-      "self_ref": "#/texts/168",
+      "self_ref": "#/texts/170",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4635,7 +4672,7 @@
       }
     },
     {
-      "self_ref": "#/texts/169",
+      "self_ref": "#/texts/171",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4654,7 +4691,7 @@
       }
     },
     {
-      "self_ref": "#/texts/170",
+      "self_ref": "#/texts/172",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4673,7 +4710,7 @@
       }
     },
     {
-      "self_ref": "#/texts/171",
+      "self_ref": "#/texts/173",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4692,7 +4729,7 @@
       }
     },
     {
-      "self_ref": "#/texts/172",
+      "self_ref": "#/texts/174",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4711,7 +4748,7 @@
       }
     },
     {
-      "self_ref": "#/texts/173",
+      "self_ref": "#/texts/175",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4730,7 +4767,7 @@
       }
     },
     {
-      "self_ref": "#/texts/174",
+      "self_ref": "#/texts/176",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4749,7 +4786,7 @@
       }
     },
     {
-      "self_ref": "#/texts/175",
+      "self_ref": "#/texts/177",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4768,7 +4805,7 @@
       }
     },
     {
-      "self_ref": "#/texts/176",
+      "self_ref": "#/texts/178",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4787,7 +4824,7 @@
       }
     },
     {
-      "self_ref": "#/texts/177",
+      "self_ref": "#/texts/179",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4806,7 +4843,7 @@
       }
     },
     {
-      "self_ref": "#/texts/178",
+      "self_ref": "#/texts/180",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4825,7 +4862,7 @@
       }
     },
     {
-      "self_ref": "#/texts/179",
+      "self_ref": "#/texts/181",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4844,7 +4881,7 @@
       }
     },
     {
-      "self_ref": "#/texts/180",
+      "self_ref": "#/texts/182",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4863,7 +4900,7 @@
       }
     },
     {
-      "self_ref": "#/texts/181",
+      "self_ref": "#/texts/183",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4882,7 +4919,7 @@
       }
     },
     {
-      "self_ref": "#/texts/182",
+      "self_ref": "#/texts/184",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4901,7 +4938,7 @@
       }
     },
     {
-      "self_ref": "#/texts/183",
+      "self_ref": "#/texts/185",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4920,7 +4957,7 @@
       }
     },
     {
-      "self_ref": "#/texts/184",
+      "self_ref": "#/texts/186",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4939,7 +4976,7 @@
       }
     },
     {
-      "self_ref": "#/texts/185",
+      "self_ref": "#/texts/187",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4958,7 +4995,7 @@
       }
     },
     {
-      "self_ref": "#/texts/186",
+      "self_ref": "#/texts/188",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4977,7 +5014,7 @@
       }
     },
     {
-      "self_ref": "#/texts/187",
+      "self_ref": "#/texts/189",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -4996,7 +5033,7 @@
       }
     },
     {
-      "self_ref": "#/texts/188",
+      "self_ref": "#/texts/190",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -5015,7 +5052,7 @@
       }
     },
     {
-      "self_ref": "#/texts/189",
+      "self_ref": "#/texts/191",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -5034,7 +5071,7 @@
       }
     },
     {
-      "self_ref": "#/texts/190",
+      "self_ref": "#/texts/192",
       "parent": {
         "$ref": "#/groups/10"
       },
@@ -5044,44 +5081,6 @@
       "prov": [],
       "orig": "H NMR spectra of the compounds ",
       "text": "H NMR spectra of the compounds ",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/191",
-      "parent": {
-        "$ref": "#/groups/10"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "1, 2, 4, 5",
-      "text": "1, 2, 4, 5",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/192",
-      "parent": {
-        "$ref": "#/groups/10"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": " is shown in Figure 1. Elemental analysis was performed using a Carlo-Erba CHN 1106 elemental analyser. Mass spectra were obtained on a Finnigan 4021 instrument. The yields were calculated from the isolated amount of the compounds ",
-      "text": " is shown in Figure 1. Elemental analysis was performed using a Carlo-Erba CHN 1106 elemental analyser. Mass spectra were obtained on a Finnigan 4021 instrument. The yields were calculated from the isolated amount of the compounds ",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -5118,6 +5117,44 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
+      "orig": " is shown in Figure 1. Elemental analysis was performed using a Carlo-Erba CHN 1106 elemental analyser. Mass spectra were obtained on a Finnigan 4021 instrument. The yields were calculated from the isolated amount of the compounds ",
+      "text": " is shown in Figure 1. Elemental analysis was performed using a Carlo-Erba CHN 1106 elemental analyser. Mass spectra were obtained on a Finnigan 4021 instrument. The yields were calculated from the isolated amount of the compounds ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/195",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "1, 2, 4, 5",
+      "text": "1, 2, 4, 5",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/196",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
       "orig": " obtained from starting hydrocarbons.",
       "text": " obtained from starting hydrocarbons.",
       "formatting": {
@@ -5129,7 +5166,7 @@
       }
     },
     {
-      "self_ref": "#/texts/195",
+      "self_ref": "#/texts/197",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5148,7 +5185,7 @@
       }
     },
     {
-      "self_ref": "#/texts/196",
+      "self_ref": "#/texts/198",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5167,7 +5204,7 @@
       }
     },
     {
-      "self_ref": "#/texts/197",
+      "self_ref": "#/texts/199",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5186,7 +5223,7 @@
       }
     },
     {
-      "self_ref": "#/texts/198",
+      "self_ref": "#/texts/200",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5205,7 +5242,7 @@
       }
     },
     {
-      "self_ref": "#/texts/199",
+      "self_ref": "#/texts/201",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5224,7 +5261,7 @@
       }
     },
     {
-      "self_ref": "#/texts/200",
+      "self_ref": "#/texts/202",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5243,7 +5280,7 @@
       }
     },
     {
-      "self_ref": "#/texts/201",
+      "self_ref": "#/texts/203",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5262,7 +5299,7 @@
       }
     },
     {
-      "self_ref": "#/texts/202",
+      "self_ref": "#/texts/204",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5281,7 +5318,7 @@
       }
     },
     {
-      "self_ref": "#/texts/203",
+      "self_ref": "#/texts/205",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5300,7 +5337,7 @@
       }
     },
     {
-      "self_ref": "#/texts/204",
+      "self_ref": "#/texts/206",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5310,44 +5347,6 @@
       "prov": [],
       "orig": ") in hexane (10 mL), CH",
       "text": ") in hexane (10 mL), CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/205",
-      "parent": {
-        "$ref": "#/groups/11"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/206",
-      "parent": {
-        "$ref": "#/groups/11"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "I",
-      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -5384,6 +5383,44 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
+      "orig": "I",
+      "text": "I",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/209",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/210",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
       "orig": " (0.64 mL, 8 mmol) was added at 0 ",
       "text": " (0.64 mL, 8 mmol) was added at 0 ",
       "formatting": {
@@ -5395,7 +5432,7 @@
       }
     },
     {
-      "self_ref": "#/texts/209",
+      "self_ref": "#/texts/211",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5414,7 +5451,7 @@
       }
     },
     {
-      "self_ref": "#/texts/210",
+      "self_ref": "#/texts/212",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5433,7 +5470,7 @@
       }
     },
     {
-      "self_ref": "#/texts/211",
+      "self_ref": "#/texts/213",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5452,7 +5489,7 @@
       }
     },
     {
-      "self_ref": "#/texts/212",
+      "self_ref": "#/texts/214",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5471,7 +5508,7 @@
       }
     },
     {
-      "self_ref": "#/texts/213",
+      "self_ref": "#/texts/215",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5490,7 +5527,7 @@
       }
     },
     {
-      "self_ref": "#/texts/214",
+      "self_ref": "#/texts/216",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5509,7 +5546,7 @@
       }
     },
     {
-      "self_ref": "#/texts/215",
+      "self_ref": "#/texts/217",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5528,7 +5565,7 @@
       }
     },
     {
-      "self_ref": "#/texts/216",
+      "self_ref": "#/texts/218",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5547,7 +5584,7 @@
       }
     },
     {
-      "self_ref": "#/texts/217",
+      "self_ref": "#/texts/219",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5566,7 +5603,7 @@
       }
     },
     {
-      "self_ref": "#/texts/218",
+      "self_ref": "#/texts/220",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5585,7 +5622,7 @@
       }
     },
     {
-      "self_ref": "#/texts/219",
+      "self_ref": "#/texts/221",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5604,7 +5641,7 @@
       }
     },
     {
-      "self_ref": "#/texts/220",
+      "self_ref": "#/texts/222",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5623,7 +5660,7 @@
       }
     },
     {
-      "self_ref": "#/texts/221",
+      "self_ref": "#/texts/223",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5642,7 +5679,7 @@
       }
     },
     {
-      "self_ref": "#/texts/222",
+      "self_ref": "#/texts/224",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5661,7 +5698,7 @@
       }
     },
     {
-      "self_ref": "#/texts/223",
+      "self_ref": "#/texts/225",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5680,7 +5717,7 @@
       }
     },
     {
-      "self_ref": "#/texts/224",
+      "self_ref": "#/texts/226",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5699,7 +5736,7 @@
       }
     },
     {
-      "self_ref": "#/texts/225",
+      "self_ref": "#/texts/227",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5718,7 +5755,7 @@
       }
     },
     {
-      "self_ref": "#/texts/226",
+      "self_ref": "#/texts/228",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5737,7 +5774,7 @@
       }
     },
     {
-      "self_ref": "#/texts/227",
+      "self_ref": "#/texts/229",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5756,7 +5793,7 @@
       }
     },
     {
-      "self_ref": "#/texts/228",
+      "self_ref": "#/texts/230",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5775,7 +5812,7 @@
       }
     },
     {
-      "self_ref": "#/texts/229",
+      "self_ref": "#/texts/231",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5794,7 +5831,7 @@
       }
     },
     {
-      "self_ref": "#/texts/230",
+      "self_ref": "#/texts/232",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5813,7 +5850,7 @@
       }
     },
     {
-      "self_ref": "#/texts/231",
+      "self_ref": "#/texts/233",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5832,7 +5869,7 @@
       }
     },
     {
-      "self_ref": "#/texts/232",
+      "self_ref": "#/texts/234",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5851,7 +5888,7 @@
       }
     },
     {
-      "self_ref": "#/texts/233",
+      "self_ref": "#/texts/235",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5870,7 +5907,7 @@
       }
     },
     {
-      "self_ref": "#/texts/234",
+      "self_ref": "#/texts/236",
       "parent": {
         "$ref": "#/groups/11"
       },
@@ -5889,7 +5926,7 @@
       }
     },
     {
-      "self_ref": "#/texts/235",
+      "self_ref": "#/texts/237",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -5908,7 +5945,7 @@
       }
     },
     {
-      "self_ref": "#/texts/236",
+      "self_ref": "#/texts/238",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -5927,7 +5964,7 @@
       }
     },
     {
-      "self_ref": "#/texts/237",
+      "self_ref": "#/texts/239",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -5946,7 +5983,7 @@
       }
     },
     {
-      "self_ref": "#/texts/238",
+      "self_ref": "#/texts/240",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -5965,7 +6002,7 @@
       }
     },
     {
-      "self_ref": "#/texts/239",
+      "self_ref": "#/texts/241",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -5984,7 +6021,7 @@
       }
     },
     {
-      "self_ref": "#/texts/240",
+      "self_ref": "#/texts/242",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6003,7 +6040,7 @@
       }
     },
     {
-      "self_ref": "#/texts/241",
+      "self_ref": "#/texts/243",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6022,7 +6059,7 @@
       }
     },
     {
-      "self_ref": "#/texts/242",
+      "self_ref": "#/texts/244",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6041,7 +6078,7 @@
       }
     },
     {
-      "self_ref": "#/texts/243",
+      "self_ref": "#/texts/245",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6060,7 +6097,7 @@
       }
     },
     {
-      "self_ref": "#/texts/244",
+      "self_ref": "#/texts/246",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6070,44 +6107,6 @@
       "prov": [],
       "orig": "Al (1.2 mL, 8 mmol) in CH",
       "text": "Al (1.2 mL, 8 mmol) in CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/245",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/246",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6144,8 +6143,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (10 mL), CH",
-      "text": " (10 mL), CH",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6182,8 +6181,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "I",
-      "text": "I",
+      "orig": " (10 mL), CH",
+      "text": " (10 mL), CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6220,8 +6219,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (0.64 mL, 8 mmol) was added at 0 ",
-      "text": " (0.64 mL, 8 mmol) was added at 0 ",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6232,44 +6231,6 @@
     },
     {
       "self_ref": "#/texts/253",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "o",
-      "text": "o",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "super"
-      }
-    },
-    {
-      "self_ref": "#/texts/254",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "C under an argon atmosphere. The mixture was stirred at room temperature for 18 hours. The reaction was terminated by dilution with CH",
-      "text": "C under an argon atmosphere. The mixture was stirred at room temperature for 18 hours. The reaction was terminated by dilution with CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/255",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6288,6 +6249,44 @@
       }
     },
     {
+      "self_ref": "#/texts/254",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " (0.64 mL, 8 mmol) was added at 0 ",
+      "text": " (0.64 mL, 8 mmol) was added at 0 ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/255",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "o",
+      "text": "o",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
       "self_ref": "#/texts/256",
       "parent": {
         "$ref": "#/groups/12"
@@ -6296,8 +6295,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": "C under an argon atmosphere. The mixture was stirred at room temperature for 18 hours. The reaction was terminated by dilution with CH",
+      "text": "C under an argon atmosphere. The mixture was stirred at room temperature for 18 hours. The reaction was terminated by dilution with CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6334,8 +6333,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
-      "text": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6372,8 +6371,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": ". The solvent was removed under reduced pressure and the residue distilled to give 0.19 g (71% isolated yield) of ",
-      "text": ". The solvent was removed under reduced pressure and the residue distilled to give 0.19 g (71% isolated yield) of ",
+      "orig": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
+      "text": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6384,120 +6383,6 @@
     },
     {
       "self_ref": "#/texts/261",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2 ",
-      "text": "2 ",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/262",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "as a colorless oil. ",
-      "text": "as a colorless oil. ",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/263",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Method B",
-      "text": "Method B",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": true,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/264",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": ": To a solution of Et",
-      "text": ": To a solution of Et",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/265",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "3",
-      "text": "3",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/266",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "Al (0.9 mL, 6 mmol) in CH",
-      "text": "Al (0.9 mL, 6 mmol) in CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/267",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6516,6 +6401,120 @@
       }
     },
     {
+      "self_ref": "#/texts/262",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". The solvent was removed under reduced pressure and the residue distilled to give 0.19 g (71% isolated yield) of ",
+      "text": ". The solvent was removed under reduced pressure and the residue distilled to give 0.19 g (71% isolated yield) of ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/263",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2 ",
+      "text": "2 ",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/264",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "as a colorless oil. ",
+      "text": "as a colorless oil. ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/265",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Method B",
+      "text": "Method B",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": true,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/266",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ": To a solution of Et",
+      "text": ": To a solution of Et",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/267",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "3",
+      "text": "3",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
       "self_ref": "#/texts/268",
       "parent": {
         "$ref": "#/groups/12"
@@ -6524,8 +6523,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": "Al (0.9 mL, 6 mmol) in CH",
+      "text": "Al (0.9 mL, 6 mmol) in CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6562,8 +6561,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (10 mL), I",
-      "text": " (10 mL), I",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6600,8 +6599,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (0.51 g, 2 mmol) was added at 0 ",
-      "text": " (0.51 g, 2 mmol) was added at 0 ",
+      "orig": " (10 mL), I",
+      "text": " (10 mL), I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6612,120 +6611,6 @@
     },
     {
       "self_ref": "#/texts/273",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "o",
-      "text": "o",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "super"
-      }
-    },
-    {
-      "self_ref": "#/texts/274",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "C under an argon atmosphere and the mixture was stirred for 15 minutes. Then tricyclo[4.1.0.0",
-      "text": "C under an argon atmosphere and the mixture was stirred for 15 minutes. Then tricyclo[4.1.0.0",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/275",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2,4",
-      "text": "2,4",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "super"
-      }
-    },
-    {
-      "self_ref": "#/texts/276",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "]heptane-5-spirocyclopropane (",
-      "text": "]heptane-5-spirocyclopropane (",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/277",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "1",
-      "text": "1",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/278",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "). (0.24 g, 2 mmol) and CH",
-      "text": "). (0.24 g, 2 mmol) and CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/279",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6744,6 +6629,120 @@
       }
     },
     {
+      "self_ref": "#/texts/274",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " (0.51 g, 2 mmol) was added at 0 ",
+      "text": " (0.51 g, 2 mmol) was added at 0 ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/275",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "o",
+      "text": "o",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
+      "self_ref": "#/texts/276",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "C under an argon atmosphere and the mixture was stirred for 15 minutes. Then tricyclo[4.1.0.0",
+      "text": "C under an argon atmosphere and the mixture was stirred for 15 minutes. Then tricyclo[4.1.0.0",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/277",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2,4",
+      "text": "2,4",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
+      "self_ref": "#/texts/278",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "]heptane-5-spirocyclopropane (",
+      "text": "]heptane-5-spirocyclopropane (",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/279",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "1",
+      "text": "1",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
       "self_ref": "#/texts/280",
       "parent": {
         "$ref": "#/groups/12"
@@ -6752,8 +6751,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "I",
-      "text": "I",
+      "orig": "). (0.24 g, 2 mmol) and CH",
+      "text": "). (0.24 g, 2 mmol) and CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6790,8 +6789,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (0.48 mL, 6 mmol) were added at 0 ",
-      "text": " (0.48 mL, 6 mmol) were added at 0 ",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6802,44 +6801,6 @@
     },
     {
       "self_ref": "#/texts/283",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "o",
-      "text": "o",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "super"
-      }
-    },
-    {
-      "self_ref": "#/texts/284",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "C and the mixture was stirred at room temperature for 6 hours. The reaction was terminated by dilution with CH",
-      "text": "C and the mixture was stirred at room temperature for 6 hours. The reaction was terminated by dilution with CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/285",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -6858,6 +6819,44 @@
       }
     },
     {
+      "self_ref": "#/texts/284",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " (0.48 mL, 6 mmol) were added at 0 ",
+      "text": " (0.48 mL, 6 mmol) were added at 0 ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/285",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "o",
+      "text": "o",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
       "self_ref": "#/texts/286",
       "parent": {
         "$ref": "#/groups/12"
@@ -6866,8 +6865,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "Cl",
-      "text": "Cl",
+      "orig": "C and the mixture was stirred at room temperature for 6 hours. The reaction was terminated by dilution with CH",
+      "text": "C and the mixture was stirred at room temperature for 6 hours. The reaction was terminated by dilution with CH",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6904,8 +6903,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
-      "text": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
+      "orig": "Cl",
+      "text": "Cl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6942,8 +6941,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": ". The solvent was removed under reduced pressure and the residue distilled to give 0.17 g (63% isolated yield) of ",
-      "text": ". The solvent was removed under reduced pressure and the residue distilled to give 0.17 g (63% isolated yield) of ",
+      "orig": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
+      "text": " (50 mL) followed by treatment with 15 wt % aq. solution of HCl (5 mL). The aqueous layer was extracted with diethyl ether (3×5 mL). The combined organic layers were washed with brine (10 mL), dried over anhydrous CaCl",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -6954,158 +6953,6 @@
     },
     {
       "self_ref": "#/texts/291",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2 ",
-      "text": "2 ",
-      "formatting": {
-        "bold": true,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/292",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "as a colorless oil. Bp 90-95 ºC (1 Torr). ",
-      "text": "as a colorless oil. Bp 90-95 ºC (1 Torr). ",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/293",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "1",
-      "text": "1",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "super"
-      }
-    },
-    {
-      "self_ref": "#/texts/294",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "H NMR (δ, ppm): 0.00-0.03 (m, 1H, C(7)H",
-      "text": "H NMR (δ, ppm): 0.00-0.03 (m, 1H, C(7)H",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/295",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "a",
-      "text": "a",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/296",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "),0.12-0.20 (m, 2H, C(9,10)H",
-      "text": "),0.12-0.20 (m, 2H, C(9,10)H",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/297",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "а",
-      "text": "а",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/298",
-      "parent": {
-        "$ref": "#/groups/12"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "), 0.37-0.45 (m, 2H, C(6)H",
-      "text": "), 0.37-0.45 (m, 2H, C(6)H",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/299",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7124,6 +6971,158 @@
       }
     },
     {
+      "self_ref": "#/texts/292",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". The solvent was removed under reduced pressure and the residue distilled to give 0.17 g (63% isolated yield) of ",
+      "text": ". The solvent was removed under reduced pressure and the residue distilled to give 0.17 g (63% isolated yield) of ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/293",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2 ",
+      "text": "2 ",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/294",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "as a colorless oil. Bp 90-95 ºC (1 Torr). ",
+      "text": "as a colorless oil. Bp 90-95 ºC (1 Torr). ",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/295",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "1",
+      "text": "1",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
+      "self_ref": "#/texts/296",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "H NMR (δ, ppm): 0.00-0.03 (m, 1H, C(7)H",
+      "text": "H NMR (δ, ppm): 0.00-0.03 (m, 1H, C(7)H",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/297",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "a",
+      "text": "a",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/298",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "),0.12-0.20 (m, 2H, C(9,10)H",
+      "text": "),0.12-0.20 (m, 2H, C(9,10)H",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/299",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "а",
+      "text": "а",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
       "self_ref": "#/texts/300",
       "parent": {
         "$ref": "#/groups/12"
@@ -7132,8 +7131,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "), 0.47-0.51 (m, 2H, C(9,10)H",
-      "text": "), 0.47-0.51 (m, 2H, C(9,10)H",
+      "orig": "), 0.37-0.45 (m, 2H, C(6)H",
+      "text": "), 0.37-0.45 (m, 2H, C(6)H",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -7151,8 +7150,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "b",
-      "text": "b",
+      "orig": "2",
+      "text": "2",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -7170,8 +7169,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": "), 0.51-0.55 (m, 2H, C(7)H",
-      "text": "), 0.51-0.55 (m, 2H, C(7)H",
+      "orig": "), 0.47-0.51 (m, 2H, C(9,10)H",
+      "text": "), 0.47-0.51 (m, 2H, C(9,10)H",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -7208,6 +7207,44 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
+      "orig": "), 0.51-0.55 (m, 2H, C(7)H",
+      "text": "), 0.51-0.55 (m, 2H, C(7)H",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/305",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "b",
+      "text": "b",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/306",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
       "orig": ", C(8)H), 0.72-0.79 (m, 1H, C(4)H), 1.06-1.11 (m, 1H, C(1)H), 1.36-1.42 (m, 1H, C(3)H), 1.45-1.48 (m, 1H, C(2)H). ",
       "text": ", C(8)H), 0.72-0.79 (m, 1H, C(4)H), 1.06-1.11 (m, 1H, C(1)H), 1.36-1.42 (m, 1H, C(3)H), 1.45-1.48 (m, 1H, C(2)H). ",
       "formatting": {
@@ -7219,7 +7256,7 @@
       }
     },
     {
-      "self_ref": "#/texts/305",
+      "self_ref": "#/texts/307",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7238,7 +7275,7 @@
       }
     },
     {
-      "self_ref": "#/texts/306",
+      "self_ref": "#/texts/308",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7257,7 +7294,7 @@
       }
     },
     {
-      "self_ref": "#/texts/307",
+      "self_ref": "#/texts/309",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7276,7 +7313,7 @@
       }
     },
     {
-      "self_ref": "#/texts/308",
+      "self_ref": "#/texts/310",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7295,7 +7332,7 @@
       }
     },
     {
-      "self_ref": "#/texts/309",
+      "self_ref": "#/texts/311",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7314,7 +7351,7 @@
       }
     },
     {
-      "self_ref": "#/texts/310",
+      "self_ref": "#/texts/312",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7333,7 +7370,7 @@
       }
     },
     {
-      "self_ref": "#/texts/311",
+      "self_ref": "#/texts/313",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7352,7 +7389,7 @@
       }
     },
     {
-      "self_ref": "#/texts/312",
+      "self_ref": "#/texts/314",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7371,7 +7408,7 @@
       }
     },
     {
-      "self_ref": "#/texts/313",
+      "self_ref": "#/texts/315",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7390,7 +7427,7 @@
       }
     },
     {
-      "self_ref": "#/texts/314",
+      "self_ref": "#/texts/316",
       "parent": {
         "$ref": "#/groups/12"
       },
@@ -7409,7 +7446,7 @@
       }
     },
     {
-      "self_ref": "#/texts/315",
+      "self_ref": "#/texts/317",
       "parent": {
         "$ref": "#/body"
       },
@@ -7421,7 +7458,7 @@
       "text": ""
     },
     {
-      "self_ref": "#/texts/316",
+      "self_ref": "#/texts/318",
       "parent": {
         "$ref": "#/body"
       },
@@ -7440,7 +7477,7 @@
       }
     },
     {
-      "self_ref": "#/texts/317",
+      "self_ref": "#/texts/319",
       "parent": {
         "$ref": "#/groups/13"
       },
@@ -7459,7 +7496,7 @@
       }
     },
     {
-      "self_ref": "#/texts/318",
+      "self_ref": "#/texts/320",
       "parent": {
         "$ref": "#/groups/13"
       },
@@ -7478,7 +7515,7 @@
       }
     },
     {
-      "self_ref": "#/texts/319",
+      "self_ref": "#/texts/321",
       "parent": {
         "$ref": "#/groups/13"
       },
@@ -7488,44 +7525,6 @@
       "prov": [],
       "orig": "Al/CH",
       "text": "Al/CH",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "baseline"
-      }
-    },
-    {
-      "self_ref": "#/texts/320",
-      "parent": {
-        "$ref": "#/groups/13"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "2",
-      "text": "2",
-      "formatting": {
-        "bold": false,
-        "italic": false,
-        "underline": false,
-        "strikethrough": false,
-        "script": "sub"
-      }
-    },
-    {
-      "self_ref": "#/texts/321",
-      "parent": {
-        "$ref": "#/groups/13"
-      },
-      "children": [],
-      "content_layer": "body",
-      "label": "text",
-      "prov": [],
-      "orig": "I",
-      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -7562,8 +7561,8 @@
       "content_layer": "body",
       "label": "text",
       "prov": [],
-      "orig": " reagent that gives the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation in good yield.",
-      "text": " reagent that gives the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation in good yield.",
+      "orig": "I",
+      "text": "I",
       "formatting": {
         "bold": false,
         "italic": false,
@@ -7575,6 +7574,44 @@
     {
       "self_ref": "#/texts/324",
       "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "2",
+      "text": "2",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "sub"
+      }
+    },
+    {
+      "self_ref": "#/texts/325",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": " reagent that gives the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation in good yield.",
+      "text": " reagent that gives the products of sequential cyclopropyl-allyl rearrangement and cyclopropanation in good yield.",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/326",
+      "parent": {
         "$ref": "#/body"
       },
       "children": [],
@@ -7585,7 +7622,7 @@
       "text": ""
     },
     {
-      "self_ref": "#/texts/325",
+      "self_ref": "#/texts/327",
       "parent": {
         "$ref": "#/body"
       },
@@ -7604,7 +7641,7 @@
       }
     },
     {
-      "self_ref": "#/texts/326",
+      "self_ref": "#/texts/328",
       "parent": {
         "$ref": "#/body"
       },
@@ -7623,7 +7660,7 @@
       }
     },
     {
-      "self_ref": "#/texts/327",
+      "self_ref": "#/texts/329",
       "parent": {
         "$ref": "#/body"
       },
@@ -7642,7 +7679,7 @@
       }
     },
     {
-      "self_ref": "#/texts/328",
+      "self_ref": "#/texts/330",
       "parent": {
         "$ref": "#/groups/14"
       },
@@ -7661,7 +7698,7 @@
       }
     },
     {
-      "self_ref": "#/texts/329",
+      "self_ref": "#/texts/331",
       "parent": {
         "$ref": "#/groups/14"
       },
@@ -7680,7 +7717,7 @@
       }
     },
     {
-      "self_ref": "#/texts/330",
+      "self_ref": "#/texts/332",
       "parent": {
         "$ref": "#/groups/14"
       },
@@ -7699,7 +7736,7 @@
       }
     },
     {
-      "self_ref": "#/texts/331",
+      "self_ref": "#/texts/333",
       "parent": {
         "$ref": "#/groups/14"
       },
@@ -7718,7 +7755,7 @@
       }
     },
     {
-      "self_ref": "#/texts/332",
+      "self_ref": "#/texts/334",
       "parent": {
         "$ref": "#/groups/14"
       },
@@ -7737,7 +7774,7 @@
       }
     },
     {
-      "self_ref": "#/texts/333",
+      "self_ref": "#/texts/335",
       "parent": {
         "$ref": "#/groups/14"
       },
@@ -7756,7 +7793,7 @@
       }
     },
     {
-      "self_ref": "#/texts/334",
+      "self_ref": "#/texts/336",
       "parent": {
         "$ref": "#/groups/15"
       },
@@ -7775,7 +7812,7 @@
       }
     },
     {
-      "self_ref": "#/texts/335",
+      "self_ref": "#/texts/337",
       "parent": {
         "$ref": "#/groups/15"
       },
@@ -7794,7 +7831,7 @@
       }
     },
     {
-      "self_ref": "#/texts/336",
+      "self_ref": "#/texts/338",
       "parent": {
         "$ref": "#/groups/15"
       },
@@ -7813,7 +7850,7 @@
       }
     },
     {
-      "self_ref": "#/texts/337",
+      "self_ref": "#/texts/339",
       "parent": {
         "$ref": "#/groups/15"
       },
@@ -7832,7 +7869,7 @@
       }
     },
     {
-      "self_ref": "#/texts/338",
+      "self_ref": "#/texts/340",
       "parent": {
         "$ref": "#/groups/15"
       },
@@ -7851,7 +7888,7 @@
       }
     },
     {
-      "self_ref": "#/texts/339",
+      "self_ref": "#/texts/341",
       "parent": {
         "$ref": "#/groups/15"
       },
@@ -7870,7 +7907,7 @@
       }
     },
     {
-      "self_ref": "#/texts/340",
+      "self_ref": "#/texts/342",
       "parent": {
         "$ref": "#/body"
       },
@@ -7889,7 +7926,7 @@
       }
     },
     {
-      "self_ref": "#/texts/341",
+      "self_ref": "#/texts/343",
       "parent": {
         "$ref": "#/groups/16"
       },
@@ -7908,7 +7945,7 @@
       }
     },
     {
-      "self_ref": "#/texts/342",
+      "self_ref": "#/texts/344",
       "parent": {
         "$ref": "#/groups/16"
       },
@@ -7927,7 +7964,7 @@
       }
     },
     {
-      "self_ref": "#/texts/343",
+      "self_ref": "#/texts/345",
       "parent": {
         "$ref": "#/groups/16"
       },
@@ -7946,7 +7983,7 @@
       }
     },
     {
-      "self_ref": "#/texts/344",
+      "self_ref": "#/texts/346",
       "parent": {
         "$ref": "#/groups/16"
       },
@@ -7965,7 +8002,7 @@
       }
     },
     {
-      "self_ref": "#/texts/345",
+      "self_ref": "#/texts/347",
       "parent": {
         "$ref": "#/groups/16"
       },
@@ -7984,7 +8021,7 @@
       }
     },
     {
-      "self_ref": "#/texts/346",
+      "self_ref": "#/texts/348",
       "parent": {
         "$ref": "#/groups/16"
       },
@@ -8003,7 +8040,7 @@
       }
     },
     {
-      "self_ref": "#/texts/347",
+      "self_ref": "#/texts/349",
       "parent": {
         "$ref": "#/groups/17"
       },
@@ -8022,7 +8059,7 @@
       }
     },
     {
-      "self_ref": "#/texts/348",
+      "self_ref": "#/texts/350",
       "parent": {
         "$ref": "#/groups/17"
       },
@@ -8041,7 +8078,7 @@
       }
     },
     {
-      "self_ref": "#/texts/349",
+      "self_ref": "#/texts/351",
       "parent": {
         "$ref": "#/groups/17"
       },
@@ -8060,7 +8097,7 @@
       }
     },
     {
-      "self_ref": "#/texts/350",
+      "self_ref": "#/texts/352",
       "parent": {
         "$ref": "#/groups/17"
       },
@@ -8079,7 +8116,7 @@
       }
     },
     {
-      "self_ref": "#/texts/351",
+      "self_ref": "#/texts/353",
       "parent": {
         "$ref": "#/groups/17"
       },
@@ -8098,7 +8135,7 @@
       }
     },
     {
-      "self_ref": "#/texts/352",
+      "self_ref": "#/texts/354",
       "parent": {
         "$ref": "#/groups/17"
       },
@@ -8117,7 +8154,7 @@
       }
     },
     {
-      "self_ref": "#/texts/353",
+      "self_ref": "#/texts/355",
       "parent": {
         "$ref": "#/groups/18"
       },
@@ -8136,7 +8173,7 @@
       }
     },
     {
-      "self_ref": "#/texts/354",
+      "self_ref": "#/texts/356",
       "parent": {
         "$ref": "#/groups/18"
       },
@@ -8155,7 +8192,7 @@
       }
     },
     {
-      "self_ref": "#/texts/355",
+      "self_ref": "#/texts/357",
       "parent": {
         "$ref": "#/groups/18"
       },
@@ -8174,7 +8211,7 @@
       }
     },
     {
-      "self_ref": "#/texts/356",
+      "self_ref": "#/texts/358",
       "parent": {
         "$ref": "#/groups/18"
       },
@@ -8193,7 +8230,7 @@
       }
     },
     {
-      "self_ref": "#/texts/357",
+      "self_ref": "#/texts/359",
       "parent": {
         "$ref": "#/groups/18"
       },
@@ -8212,7 +8249,7 @@
       }
     },
     {
-      "self_ref": "#/texts/358",
+      "self_ref": "#/texts/360",
       "parent": {
         "$ref": "#/groups/18"
       },
@@ -8231,7 +8268,7 @@
       }
     },
     {
-      "self_ref": "#/texts/359",
+      "self_ref": "#/texts/361",
       "parent": {
         "$ref": "#/groups/19"
       },
@@ -8250,7 +8287,7 @@
       }
     },
     {
-      "self_ref": "#/texts/360",
+      "self_ref": "#/texts/362",
       "parent": {
         "$ref": "#/groups/19"
       },
@@ -8269,7 +8306,7 @@
       }
     },
     {
-      "self_ref": "#/texts/361",
+      "self_ref": "#/texts/363",
       "parent": {
         "$ref": "#/groups/19"
       },
@@ -8288,7 +8325,7 @@
       }
     },
     {
-      "self_ref": "#/texts/362",
+      "self_ref": "#/texts/364",
       "parent": {
         "$ref": "#/groups/19"
       },
@@ -8307,7 +8344,7 @@
       }
     },
     {
-      "self_ref": "#/texts/363",
+      "self_ref": "#/texts/365",
       "parent": {
         "$ref": "#/groups/19"
       },
@@ -8326,7 +8363,7 @@
       }
     },
     {
-      "self_ref": "#/texts/364",
+      "self_ref": "#/texts/366",
       "parent": {
         "$ref": "#/groups/19"
       },
@@ -8345,7 +8382,7 @@
       }
     },
     {
-      "self_ref": "#/texts/365",
+      "self_ref": "#/texts/367",
       "parent": {
         "$ref": "#/groups/20"
       },
@@ -8364,7 +8401,7 @@
       }
     },
     {
-      "self_ref": "#/texts/366",
+      "self_ref": "#/texts/368",
       "parent": {
         "$ref": "#/groups/20"
       },
@@ -8383,7 +8420,7 @@
       }
     },
     {
-      "self_ref": "#/texts/367",
+      "self_ref": "#/texts/369",
       "parent": {
         "$ref": "#/groups/20"
       },
@@ -8402,7 +8439,7 @@
       }
     },
     {
-      "self_ref": "#/texts/368",
+      "self_ref": "#/texts/370",
       "parent": {
         "$ref": "#/groups/20"
       },
@@ -8421,7 +8458,7 @@
       }
     },
     {
-      "self_ref": "#/texts/369",
+      "self_ref": "#/texts/371",
       "parent": {
         "$ref": "#/groups/20"
       },
@@ -8440,7 +8477,7 @@
       }
     },
     {
-      "self_ref": "#/texts/370",
+      "self_ref": "#/texts/372",
       "parent": {
         "$ref": "#/groups/20"
       },
@@ -8459,7 +8496,7 @@
       }
     },
     {
-      "self_ref": "#/texts/371",
+      "self_ref": "#/texts/373",
       "parent": {
         "$ref": "#/body"
       },

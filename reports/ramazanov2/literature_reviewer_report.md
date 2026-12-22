@@ -1,38 +1,37 @@
-# Literature Reviewer Report
+# Literature Reviewer Report — Ramazanov et al. (Et3Al/CH2I2 rearrangement of cyclopropanated cyclopentadienes, Ufa)
 
-**Manuscript:** Ramazanov, Yaroslavova, Yaubasrov, Dzhemilev — "Unusual rearrangement in the reaction of cyclopropanated cyclopentadienes with Et3Al/CH2I2 in CH2Cl2" (research communication)
-**Scope:** Bibliography (lines 61–77, refs 1–8) and in-text citations (lines 15, 31, 33, 41, 47) of `workspace/extracted/ramazanov2/document.md`. Text-only assessment; no external database access was used.
+**Scope:** Citation integrity, bibliography completeness/consistency (lines 63–79), and claim-to-reference alignment for all in-text citations (lines 17, 27, 33, 35, 43, 49), based solely on the supplied text.
 
-## Summary of checks performed
+## Verification performed
 
-1. **In-text ↔ bibliography mapping (PASS):** In-text citations found are [1] (lines 15, 41), [2] (lines 15, 33, 47), [3] (line 15), [4] (line 31), [5] (line 31), [6] (line 47), [7,8] (line 47). All eight bibliography entries are cited at least once; there are no orphan (uncited) references and no gaps/shifts in numbering 1–8. First-appearance order (1, 2, 3, 4, 5, 6, 7, 8) is consistent with sequential numbering.
-2. **Duplicates (PASS):** No duplicate bibliography entries detected; refs 1 and 2 are distinct self-citations (2017 Eur. J. Org. Chem.; 2018 Russ. Chem. Bull.).
-3. **Completeness (PASS with notes):** All entries have authors, year, journal, volume, and page range. Page ranges use consistent en-dash style throughout.
-4. **Claim-to-reference plausibility (text-based):** Attributions at refs [1], [2], [4], [5], [7], [8] are internally plausible from context; ref [6] raised as a question only (see table).
+| Check | Method | Result |
+|---|---|---|
+| In-text citations vs. reference list | Manual mapping of all bracketed numbers [1]–[8] in text to entries (1)–(8) | All 8 references cited; all 8 cited numbers exist; no gaps or shifts |
+| Duplicate entries | Inspection of lines 65–79 | None found |
+| Sequential numbering | Inspection | 1–8, no skips |
+| Entry completeness (authors/year/journal/volume/pages) | Inspection of each entry | Complete for (1), (2), (4)–(8); (3) is "Unpublished results" |
+| Formatting consistency | Inspection | Consistent ACS-style abbreviations throughout; no article titles (consistent with target-journal style) |
 
 ## Findings
 
 | No. | Severity | Section/compound | Finding | Evidence | Recommended action |
-|----|----------|------------------|---------|----------|--------------------|
-| 1 | Minor issue | §Introduction, ref [3] | [Medium] Ref [3] is the bare entry "Unpublished results", cited at line 15 for the key motivating observation (minor rearrangement product during fulvene cyclopropanation). Citing unpublished work as a numbered reference is weakly supported practice for a published communication; the sentence also contains a grammatical slip ("may proceeds", line 15). | Line 15: "…a presumable rearrangement product was formed in minor amounts in addition to the cyclopropanation product.[3]"; line 67: "(3) Unpublished results." | Either remove the citation and reword as authors' own preliminary observation, or replace with an in-press/"to be published" pointer; fix "may proceeds" → "may proceed". |
-| 2 | Minor issue | Title block vs ref [2] | [High] Author-name inconsistency: title block (line 3) lists "Yaubasrov N.R." while ref [2] (line 65) lists "Yaubasarov, N. R." One of the two spellings is a typo; the correct transliteration should be applied consistently in both places. | Line 3: "Yaubasrov N.R."; line 65: "Yaubasarov, N. R." | Verify the author's preferred spelling and correct either the title block or ref [2] accordingly. |
-| 3 | Minor issue | References 1–8, journal style | [High] Inconsistent journal-name style: ref [1] uses the spelled-out "European J. Org. Chem." while all other references use standard abbreviations (Chem. Rev., J. Am. Chem. Soc., Tetrahedron, J. Org. Chem.). | Line 63 vs lines 69, 71, 73, 75, 77 | Standardize to "Eur. J. Org. Chem." (or the target journal's house style) for consistency. |
-| 4 | Question for the authors | Ref [2] | [Medium] Ref [2] is cited as "*Russ. Chem. Bull.* **2018**, *67*, 479–484". If the cited article is the English translation, the conventional citation is "Russ. Chem. Bull., Int. Ed." (or the Russian original with the Int. Ed. note). Please confirm which version is intended. | Line 65 | Specify "Russ. Chem. Bull., Int. Ed." if an English-language version is cited, per journal conventions. |
-| 5 | Question for the authors | §Experimental, ref [6] | [Low] Line 47 attributes the synthesis of spiro[2.4]hepta-4,6-diene from cyclopentadiene + 1,2-dibromoethane with sodium amide to Wilcox & Craig, *J. Am. Chem. Soc.* **1961**, *83*, 3866–3871. Externally unverifiable here, but a 1961 JACS attribution for an NaNH2-mediated spiro-diene synthesis is worth the authors double-checking against the original (the classic NaNH2/dihalo route may derive from a different paper). Flagged as a question only. | Line 47: "Spiro[2.4]hepta-4,6-diene was obtained by the reaction of cyclopentadiene with 1,2-dibromoethane in the presence of sodium amide.[6]"; line 73 | Authors to confirm ref [6] indeed describes the NaNH2 method; if not, cite the correct primary source. |
-| 6 | Suggestion | §Results and discussion, line 39 | [Low] The claim of "strong aluminum π-complexation with the aromatic ring" preventing carbocation formation in **4d** is a general mechanistic assertion with no supporting citation (internal mechanistic reasoning at lines 25, 31 is likewise uncited, but is explicitly framed as the authors' proposal). | Line 39 | Optional: add a citation for aluminum–arene π-complexation, or soften wording to clearly mark it as a hypothesis. |
-| 7 | Suggestion | Keywords, line 11 | [Low] Keyword "fulvens" is a misspelling of "fulvenes" (used correctly throughout the text, e.g., lines 15, 33, 47), and the keyword "spiro[2,4]hepta-4,6-diene" uses a comma where the text correctly uses "spiro[2.4]". Not a reference issue per se, but affects indexability of the communication. | Line 11 vs lines 15/33/47 | Correct keywords to "fulvenes" and "spiro[2.4]hepta-4,6-diene". |
+|---|---|---|---|---|---|
+| 1 | Major concern | §Introduction, ref (3) | [High] Reference (3) consists only of "Unpublished results" and is cited for a specific, checkable claim (formation of a "presumable rearrangement product … in addition to the cyclopropanation product" after two days). An unpublished/private communication cannot be verified by readers or reviewers and many journals disallow numbered citations of unpublished data. | Line 17: "…a presumable rearrangement product was formed in minor amounts…[3]"; line 69: "(3) Unpublished results." | Either replace with an inline phrase ("unpublished observations of the authors") and renumber, or confirm the target journal permits numbered unpublished entries; ideally deposit the data in the SI. |
+| 2 | Question for the authors | §Results, line 43 | [Medium] The three NBO charges (Me2Al(+)·ClCH2Cl +1.91; MeMg(+)·Me2O +1.57; MeZn(+)·Me2O +1.43 au) are attributed to ref [1] ("our previous paper"), but the values cannot be cross-checked from the supplied material. | Line 43 cites ref (1) (Ramazanov et al., *Eur. J. Org. Chem.* **2017**, 7060–7067) for the quoted charges. | Verify against the published text of ref [1] that the exact values, solvation models, and charge type (NBO) match. |
+| 3 | Question for the authors | §Results, line 33, ref (4) | [Medium] Ref (4) is listed with a single author (Kulinkovich, O. G.) for the *Chem. Rev.* 2003 cyclopropanol review; some bibliographic databases list this review with additional co-authors. The claim (cyclopropyl–allyl rearrangement well known for cyclopropanols) is plausibly supported by that review, but authorship should be confirmed. | Line 71: "(4) Kulinkovich, O. G. *Chem. Rev.* **2003**, *103*, 2597–2632." | Confirm the author list against the original *Chem. Rev.* article; add co-authors if applicable. |
+| 4 | Minor issue | §Introduction, line 17 | [Medium] The novelty statement attributes to ref [1] "the first example of ring opening in the non-activated spiropentanes", yet the same sentence describes products that are substituted spiro[2.3]hexanes from alkylidenecyclopropanes. "Spiropentanes" vs. spiro[2.3]hexane framework is inconsistent terminology for the claimed precedent; a reader cannot map the claim precisely onto ref [1] from the text given. | Line 17: "…gives exclusively substituted spiro[2.3]hexanes due to cyclopropylmethyl-cyclobutyl rearrangement.[1] … the first example of ring opening in the non-activated spiropentanes…" | Clarify the substrate class in ref [1] (spiropentane vs. spiro[2.3]hexane) and align the wording, or restate the "first example" claim precisely. |
+| 5 | Suggestion | References (1)–(8) | [High] No entry carries a DOI, and page ranges are absent only for (3). Absence of DOIs is acceptable for older-style journals but would aid verification. | Lines 65–79. | Add DOIs where available, per journal policy. |
+| 6 | Suggestion | §Experimental, line 49 | [Low] Fulvene syntheses are cited to (7,8) collectively and compound **4e**/4a-4a′ to (2); it would help readers to indicate which of (7)/(8) covers which specific fulvene **3a–e** (6-propyl…6,6-dimethyl), since the methods differ (aldehydes vs. ketones). | Line 49: "Fulvens were obtained by cyclocondensation … according to known methods.[7,8]" | Optionally map refs to individual fulvenes. |
 
-## Positive verifications (no action needed)
+## Positive confirmations
 
-- **Ref [1]** (Ramazanov et al., Eur. J. Org. Chem. 2017): self-citation at lines 15 ("Earlier, we have found…") and 41 ("According to our previous paper,[1]") for alkylidenecyclopropanes/NBO charges — internally consistent attribution.
-- **Ref [2]** (Ramazanov et al., Russ. Chem. Bull. 2018): self-citation for fulvene cyclopropanation and preparation of **4e** / **4a**+**4a′** (lines 15, 33, 47) — consistent.
-- **Ref [4]** (Kulinkovich, Chem. Rev. 2003): plausible support for "cyclopropyl–allyl rearrangement… well known for cyclopropanols" (line 31), a topic squarely within that review's scope.
-- **Ref [5]** (Deno et al., JACS 1965): plausible support for the cyclopropyl-vs-phenyl cation-stabilization statement (line 31).
-- **Refs [7,8]** (Coşkun/Erden, Tetrahedron 2011; Olah et al., J. Org. Chem. 1977): plausible general citations for known fulvene synthesis methods (line 47). Diacritic in "Coşkun" renders correctly; no encoding problem flagged.
-- Formatting of author initials, bold years, italic volumes, and en-dash page ranges is otherwise consistent across refs 1–8; ref [1]'s doubled "2017, 2017" matches the year-volume convention of Eur. J. Org. Chem. and is not an error.
+- All eight bibliography entries are cited at least once in the text ([1] lines 17, 43; [2] lines 17, 35, 49; [3] line 17; [4], [5] line 33; [6]–[8] line 49); no uncited or phantom references, no numbering gaps or shifts.
+- No duplicate entries; numbering is sequential (1)–(8).
+- Entries (1), (2), (4)–(8) are complete with authors, journal, year, volume, and page ranges; formatting is internally consistent (journal abbreviations, italics conventions).
+- Self-citations are consistent with the author list: [1] and [2] both include Ramazanov I.R. and Dzhemilev U.M., supporting "we have found / our previous paper" attributions.
+- Reference (3) is explicitly labeled as unpublished, and the in-text use at line 17 ("was noticed…[3]") is consistent with a private communication rather than a published claim.
+- Claim alignment for [5] (cyclopropane vs. phenyl interaction with cationic carbon, Deno JACS 1965) and [6] (spiro[2.4]hepta-4,6-diene from cyclopentadiene + 1,2-dibromoethane/NaNH2, Wilcox & Craig JACS 1961) is plausible from titles/context.
 
-## Global limitation (stated once)
+## Global limitation
 
-Schemes 1–3, Figure 1, and Supporting Information were not extracted into `document.md`; no citation-related conclusions depend on them, and no external bibliographic databases were consulted, so all attribution checks are text-internal plausibility judgments only.
-
-**Counts:** Critical errors: 0 · Major concerns: 0 · Minor issues: 3 · Questions for the authors: 2 · Suggestions: 2
+Schemes 1–3, Figure 1, and the Supporting Information were not extracted, and reference article titles are absent (consistent with journal style); therefore claim-to-reference alignment could be judged only from author/year/journal context and in-text phrasing, not from original article titles or data. This caveat applies to all findings above.

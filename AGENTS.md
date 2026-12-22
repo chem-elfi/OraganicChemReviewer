@@ -2,9 +2,9 @@
 
 ## Scope
 
-This file defines the shared rules for all reviewer subagents of OrganicChemReviewer
+This file defines the shared rules for all subagents of OrganicChemReviewer
 (`structure_reviewer`, `reaction_reviewer`, `spectra_reviewer`, `experimental_reviewer`,
-`literature_reviewer`). Their agent files contain only the role and the specialist checklist.
+`literature_reviewer`, and `review_auditor`). Their agent files contain only the role and the specialist checklist.
 If any instruction here conflicts with the coordinator's prompt for the current delegation,
 the coordinator's prompt wins.
 
@@ -14,7 +14,8 @@ the coordinator's prompt wins.
 2. **Work from the coordinator's prompt and the ONE supplied manuscript file.**
    - If the coordinator specifies exact line ranges (e.g., `Experimental` or `References` sections), read ONLY those line ranges plus any brief context anchors mentioned in the prompt.
    - Otherwise, read the full `document.md` at the exact absolute path given in the prompt sequentially in chunks of **500 lines** (`limit=500`: `offset=1`, `501`, `1001`, `1501`, etc.) so tool outputs are never truncated mid-chunk.
-   - `document.md` is the ONLY file you may read. NEVER search the filesystem, execute scripts, or read any other file (including `document.json`, `metadata.json`, or the original PDF).
+   - `document.md` is the ONLY manuscript file you may read (except `review_auditor`, which also reads `review_report.md`). NEVER search the filesystem or read any other file (`document.json`, `metadata.json`, or the original PDF).
+   - **Quantitative calculation rule:** NEVER compute reagent moles, densities, equivalents, or NMR integration sums in your head. If your agent permissions allow `python -c`, execute a stateless `python -c "..."` one-liner to verify every stoichiometric or spectral sum before writing a finding. Otherwise, NEVER run scripts or shell commands.
 3. **Missing context handling:** If the coordinator sent a placeholder or omitted essential data required to perform your task, start your response immediately with:
    `MISSING_CONTEXT_ERROR: <explicit list of missing sections, compound numbers, or data>`
    Do NOT guess or invent missing data.
@@ -27,7 +28,7 @@ the coordinator's prompt wins.
 
 ## GLOBAL EXTRACTION LIMITATIONS (do NOT re-report these as per-issue findings)
 
-1. **Known conversion artifacts are NOT manuscript errors.** The coordinator's prompt lists the specific PDF→Markdown artifacts verified in THIS manuscript (e.g., table blocks split across the text, duplicated table headers, layout artifacts in the reference section). Do not flag any of the listed items.
+1. **Known conversion artifacts are NOT manuscript errors.** The coordinator's prompt lists the specific PDF→Markdown artifacts verified in THIS manuscript (e.g., margin line numbers stripped during ingestion, table blocks split across the text, layout artifacts in the reference section). Do not flag any of the listed items.
 2. **Some material may not be present in `document.md`.** The coordinator's prompt lists exactly what is missing for THIS manuscript (typically figures, schemes, and/or Supporting Information). Judge solely from text-based evidence. If a conclusion would depend on missing material, state this ONCE as a single global limitation at the end of your report — not as an individual issue.
 
 ## REPORT WRITING

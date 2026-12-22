@@ -9,6 +9,7 @@ permissions:
     "*.md": allow
   bash:
     "*": deny
+    "*python* -c *": allow
     # Read-only навигация (безопасные перечисления и чтение)
     "Get-ChildItem *": allow
     "Get-Content *": allow
@@ -77,7 +78,9 @@ Read and follow these operational rules strictly on every turn:
      - **Turn D:** Call ONLY `spectra_reviewer` -> wait for completion -> verify `reports/<manuscript_slug>/spectra_reviewer_report.md`.
      - **Turn E:** Call ONLY `experimental_reviewer` -> wait for completion -> verify `reports/<manuscript_slug>/experimental_reviewer_report.md`.
      - **Turn F:** Call ONLY `literature_reviewer` -> wait for completion -> verify `reports/<manuscript_slug>/literature_reviewer_report.md`.
-     - **Turn G:** Synthesize and write `reports/<manuscript_slug>/review_report.md` -> verify via targeted `grep` -> output the final completion message.
+     - **Turn G:** Build the skeleton `reports/<manuscript_slug>/review_report.md`, merge the 5 subagent reports incrementally (one per edit), run `python scripts/finalize_report.py` for §8 deduplication/renumbering, and complete narrative sections `§§1–2` and `§§9–11`.
+     - **Turn H:** Call ONLY `review_auditor` (`variant: high`) -> wait for completion -> read `reports/<manuscript_slug>/audit_report.md`.
+     - **Turn I:** Apply any confirmed corrections from `audit_report.md` to `reports/<manuscript_slug>/review_report.md` (re-running `finalize_report.py` if §8 rows were deleted/merged) -> run `python scripts/finalize_report.py reports/<manuscript_slug>/review_report.md --check` -> once `ALL CHECKS PASSED` is returned, output the final completion message.
 5. **Check completed agents before every call:** Inspect the tool outputs already present in your conversation history. NEVER call an agent that has already saved a valid report (unless resolving a specific contradiction between two agents).
 6. **On tool error (`Invalid arguments` or JSON parse error):** Do NOT write a text summary and do NOT stop. Immediately retry the tool call with valid JSON arguments.
 7. **Prevent tool-call JSON parser crashes (CRITICAL FOR `subagent` AND `write`):**

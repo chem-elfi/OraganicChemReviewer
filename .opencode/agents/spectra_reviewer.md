@@ -6,7 +6,9 @@ permission:
   edit:
     "*": deny
     "reports/**": allow
-  bash: deny
+  bash:
+    "*": deny
+    "*python* -c *": allow
   webfetch: deny
   websearch: deny
   task: deny
