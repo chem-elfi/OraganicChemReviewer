@@ -1,7 +1,7 @@
 {
   "source_file": "D:\\OrganicChemReviewer\\manuscripts\\input\\ramazanov2.docx",
   "source_sha256": "a00b094de8e1e8d904897ece6f8caec230a0a3c80970ce88f130210910cade6b",
-  "processed_utc": "2026-12-22T08:05:15.141458+00:00",
+  "processed_utc": "2026-12-22T13:44:16.108362+00:00",
   "markdown_characters": 11955,
   "status": "ConversionStatus.SUCCESS",
   "note": "Распознавание химических структур и схем требует отдельной проверки.",
@@ -9,17 +9,77 @@
   "sections": {
     "main_text": [
       1,
-      79
+      62
     ],
-    "experimental": null,
-    "conclusions": null,
-    "references": null
+    "experimental": [
+      45,
+      46
+    ],
+    "conclusions": [
+      55,
+      58
+    ],
+    "references": [
+      63,
+      79
+    ]
   },
   "counts": {
-    "references_entries": 0,
+    "references_entries": 8,
     "image_placeholders": 3,
     "markdown_tables": 0,
     "removed_margin_line_numbers": 0
   },
-  "headings": []
+  "headings": [
+    {
+      "line": 15,
+      "level": 2,
+      "title": "Introduction"
+    },
+    {
+      "line": 19,
+      "level": 2,
+      "title": "Results and discussion"
+    },
+    {
+      "line": 23,
+      "level": 2,
+      "title": "Scheme 1"
+    },
+    {
+      "line": 29,
+      "level": 2,
+      "title": "Scheme 2"
+    },
+    {
+      "line": 37,
+      "level": 2,
+      "title": "Scheme 3"
+    },
+    {
+      "line": 45,
+      "level": 2,
+      "title": "Experimental"
+    },
+    {
+      "line": 47,
+      "level": 2,
+      "title": "General"
+    },
+    {
+      "line": 55,
+      "level": 2,
+      "title": "Conclusion"
+    },
+    {
+      "line": 59,
+      "level": 2,
+      "title": "Acknowledgements"
+    },
+    {
+      "line": 63,
+      "level": 2,
+      "title": "References"
+    }
+  ]
 }

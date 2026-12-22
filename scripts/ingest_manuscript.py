@@ -51,7 +51,6 @@ def clean_margin_line_numbers(md: str) -> tuple[str, int]:
     cleaned_md = re.sub(r"\n{3,}", "\n\n", "\n".join(cleaned_lines))
     return cleaned_md, len(to_remove)
 
-
 def analyze_markdown_structure(md: str) -> dict:
     lines = md.splitlines()
     total_lines = len(lines)
@@ -62,10 +61,27 @@ def analyze_markdown_structure(md: str) -> dict:
 
     for idx, line in enumerate(lines, start=1):
         stripped = line.strip()
-        m = re.match(r"^(#{1,4})\s+(.+)$", stripped)
-        if m:
-            title = m.group(2).strip()
-            headings.append({"line": idx, "level": len(m.group(1)), "title": title})
+        if not stripped:
+            continue
+
+        # 1. Стандартный Markdown-заголовок (# Title)
+        m_hash = re.match(r"^(#{1,4})\s+(.+)$", stripped)
+        # 2. Заголовок в виде отдельной жирной строки (**Experimental**, **References** и т.п.)
+        m_bold = re.match(r"^\*\*([^*]{2,80})\*\*\.?$", stripped)
+
+        title = None
+        level = 2
+        if m_hash:
+            level = len(m_hash.group(1))
+            title = m_hash.group(2).strip().rstrip(".")
+        elif m_bold:
+            candidate = m_bold.group(1).strip().rstrip(".")
+            if len(candidate.split()) <= 8 and not candidate.endswith((",", ";", ":")):
+                title = candidate
+                level = 2
+
+        if title:
+            headings.append({"line": idx, "level": level, "title": title})
             low = title.lower()
             if exp_start is None and re.search(r"\bexperimental\b", low):
                 exp_start = idx
@@ -89,8 +105,8 @@ def analyze_markdown_structure(md: str) -> dict:
 
     ref_count = 0
     if ref_start is not None:
-        for line in lines[ref_start - 1 : total_lines]:
-            if re.match(r"^\s*(\[\d+\]|\d+\.)\s+\S", line):
+        for line in lines[ref_start:total_lines]:
+            if re.match(r"^\s*(\[\d+\]|\(\d+\)|\d+\.)\s+\S", line):
                 ref_count += 1
 
     image_placeholders = sum(
@@ -113,6 +129,8 @@ def analyze_markdown_structure(md: str) -> dict:
         },
         "headings": headings,
     }
+
+
 
 
 def main():
