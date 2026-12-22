@@ -1,0 +1,11 @@
+{
+  "delete": [1, 3, 4, 6, 8, 15, 16, 19, 32, 34],
+  "merge_replace": {
+    "28": [
+      "§Experimental, lines 49 & 51, Methods A/B; CH2I2 stoichiometry",
+      "[High] Stated molar amounts of CH2I2 do not match the stated volumes. With d(CH2I2) ~2.2-2.4 g/mL (MW 267.8; two reviewers independently recomputed from 2.19 and 2.42 g/mL), 0.64 mL corresponds to only ~4-6 mmol, not the stated 8 mmol (8 mmol would need ~0.9-1.0 mL); 0.48 mL corresponds to ~4 mmol, not 6 mmol. As written, the claimed 4 equivalents of CH2I2 in Method A are not actually charged. The Et3Al volumes (1.2 mL = 8 mmol; 0.9 mL = 6 mmol) are consistent only with neat reagent (d ~0.73 g/mL), whose form/concentration is never stated (also raised for Et3Al separately).",
+      "Line 49: \"CH2I2 (0.64 mL, 8 mmol)\"; line 51 Method A: \"CH2I2 (0.64 mL, 8 mmol)\", Method B: \"CH2I2 (0.48 mL, 6 mmol)\"; independent mmol recomputation from volumes by two reviewers.",
+      "Recheck pipetted volumes vs mmol; correct one of the two values; state whether neat or solution reagents were used and the actual equivalents of CH2I2 relative to substrate."
+    ]
+  }
+}

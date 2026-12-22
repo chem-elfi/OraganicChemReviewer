@@ -1,8 +1,25 @@
 {
   "source_file": "D:\\OrganicChemReviewer\\manuscripts\\input\\ramazanov2.docx",
   "source_sha256": "e7a9aac26f7bb78ab697118a7243d61d8830bebdbad9ae6923add26a3c9bc540",
-  "processed_utc": "2026-12-17T07:52:17.969265+00:00",
+  "processed_utc": "2026-12-22T06:00:20.188520+00:00",
   "markdown_characters": 11718,
   "status": "ConversionStatus.SUCCESS",
-  "note": "Распознавание химических структур и схем требует отдельной проверки."
+  "note": "Распознавание химических структур и схем требует отдельной проверки.",
+  "total_lines": 77,
+  "sections": {
+    "main_text": [
+      1,
+      77
+    ],
+    "experimental": null,
+    "conclusions": null,
+    "references": null
+  },
+  "counts": {
+    "references_entries": 0,
+    "image_placeholders": 3,
+    "markdown_tables": 0,
+    "removed_margin_line_numbers": 0
+  },
+  "headings": []
 }

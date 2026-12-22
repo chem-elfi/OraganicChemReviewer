@@ -20,4 +20,4 @@ try:
         print("llama.cpp API: HTTP", r.status)
         print(r.read(1500).decode("utf-8", errors="replace"))
 except Exception as e:
-    print("llama.cpp API: NOT AVAILABLE", repr(e))
+    print("RustingStrata API: NOT AVAILABLE", repr(e))

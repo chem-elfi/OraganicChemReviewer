@@ -1,0 +1,12 @@
+﻿{
+    "slug":  "ramazanov2",
+    "manuscript_dir":  "D:\\OrganicChemReviewer\\workspace\\extracted\\ramazanov2",
+    "document_md":  "D:\\OrganicChemReviewer\\workspace\\extracted\\ramazanov2\\document.md",
+    "document_json":  "D:\\OrganicChemReviewer\\workspace\\extracted\\ramazanov2\\document.json",
+    "metadata_json":  "D:\\OrganicChemReviewer\\workspace\\extracted\\ramazanov2\\metadata.json",
+    "source_file":  "D:\\OrganicChemReviewer\\manuscripts\\input\\ramazanov2.docx",
+    "source_sha256":  "e7a9aac26f7bb78ab697118a7243d61d8830bebdbad9ae6923add26a3c9bc540",
+    "run_utc":  "2026-12-22T06:00:20.9272696Z",
+    "cached":  false,
+    "log_file":  "D:\\OrganicChemReviewer\\logs\\ingest_ramazanov2.log"
+}

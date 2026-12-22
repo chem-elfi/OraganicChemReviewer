@@ -1,0 +1,38 @@
+# Spectra Reviewer Report — Ramazanov et al., Et3Al/CH2I2 rearrangement/cyclopropanation (compounds 1 and 2)
+
+**Scope:** Experimental section, lines 43–51 of `document.md` (compounds **1** and **2**), plus main-text NMR claim at line 19. Findings based on text-based evidence only (see global limitation at end).
+
+## Checks performed
+
+- ¹H integration sums vs molecular formula for **1** (C9H12) and **2** (C10H14).
+- ¹³C signal counts vs carbon count and molecular symmetry (5 signals/9 C for **1**; 9 signals/10 C for **2**).
+- Chemical-shift plausibility for polycyclopropanes (cyclopropyl 0–1 ppm region, bridgehead/CH shifts).
+- Internal consistency of atom labels between ¹H and ¹³C lists (labels refer to absent Figure 1).
+- EI-MS plausibility (M⁺, M–CH3, tropylium m/z 91) for both compounds.
+- Elemental-analysis arithmetic for C9H12 and C10H14.
+- Support in the reported data for the *trans*-configuration claim (line 19).
+- Signs of impurities/isomeric mixtures in the listed data.
+
+## Findings
+
+| No. | Severity | Section/compound | Finding | Evidence | Recommended action |
+|----|----------|------------------|---------|----------|--------------------|
+| 1 | Critical error | §Experimental, line 51, compound 2 | ¹H NMR integration sums to 13H, one proton short of the 14H required by C10H14. The missing proton is the C(5)H methine bearing the cyclopropyl group — i.e., the very methine created by the key cyclopropyl–allyl rearrangement/spiro-ring-opening. It may be hidden inside the 0.51–0.55 multiplet (listed as only 2H for C(7)Hβ + C(8)H) or omitted entirely. [High] | Listed integrations: 1 (C(7)Ha) + 2 (C(9,10)Hα) + 2 (C(6)H2) + 2 (C(9,10)Hβ) + 2 (C(7)Hβ, C(8)H) + 1 (C(4)H) + 1 (C(1)H) + 1 (C(3)H) + 1 (C(2)H) = 13H; formula C10H14 requires 14H (line 51). | Re-examine/re-report the full ¹H spectrum; state explicitly which multiplet contains C(5)H and correct the integration labels. |
+| 2 | Major concern | §Experimental, line 51, compound 2 | ¹³C NMR lists only 9 signals for 10 carbons. The missing carbon is C(5), the cyclopropyl-bearing methine (~expected δ 25–40 ppm in a strained polycyclic framework), not accounted for by any listed resonance. The upfield pair 3.93/4.12 is plausibly assigned to the diastereotopic cyclopropane CH2 carbons C(9)/C(10), and 14.50 to cyclopropane methine C(8), so neither can substitute for C(5). A silent or misassigned carbon at the rearrangement center undermines the structural proof of the rearrangement. [High] | ¹³C list: 3.93, 4.12, 9.95, 14.45, 14.50, 18.40, 19.76, 23.52, 24.85 — 9 lines, no C(5) (line 51); compound **1** (same skeleton) shows its spiro C(5) at 29.00 (line 49). | Confirm C(5) resonance (check for overlap/coalescence, re-run or expand ¹³C, consider DEPT/HSQC); report all 10 carbons or explain the omission. |
+| 3 | Major concern | Main text line 19; §Experimental lines 49, 51, compound 2 | The claim that the *trans*-configuration of the cyclopropane moieties "was established by analysis of NMR spectra" is not supported by the data actually reported: no NOE/NOESY data, no coupling constants (J, Hz), and no resolved multiplet structure are given anywhere for **1** or **2**; all signals are broad/overlapping multiplets. ¹H/¹³C chemical shifts alone cannot establish this stereochemistry in such a crowded cyclopropane region (δ 0.0–1.5 ppm). [High] | Line 19 claim vs. line 51 data: every resonance reported as "(m, ...)" with no J values; no 2D NMR mentioned in General section (line 47, only 1D ¹H/¹³C on a Bruker Avance-400). | Either provide the supporting evidence (NOE correlations, J values, or X-ray) or soften the claim to "consistent with" / "presumed" trans configuration. |
+| 4 | Question for the authors | §Experimental, line 51, compound 2 | C(7)Ha is reported at δ 0.00–0.03 ppm — essentially at the TMS reference. While strongly shielded protons are possible inside the shielding cone of adjacent cyclopropane rings in polycyclopropanes, a value of exactly 0.00 ppm for a non-cyclopropane CH warrants confirmation (e.g., risk of mis-referencing, or a swapped label with cyclopropyl C(9,10)Hα at 0.12–0.20). [Medium] | Line 51: "0.00-0.03 (m, 1H, C(7)Ha)"; cf. all cyclopropane-region signals of **1** at 0.38–0.58 (line 49). | Confirm the chemical-shift reference and the C(7)Ha assignment (ideally with a 2D experiment); state referencing convention explicitly. |
+| 5 | Minor issue | §Experimental, lines 49 and 51, compounds 1 and 2 | Malformed elemental-analysis text: "Found: %, C, 89.8; H, 10.0" (and "Found: %, C, 89.4; H, 10.5") contains a stray "%," before C in both entries. The calculated values themselves are arithmetically correct (C9H12: C 89.94/H 10.06; C10H14: C 89.49/H 10.51) and found values agree well. [High] | Lines 49, 51: "Found: %, C, 89.8; H, 10.0"; "Found: %, C, 89.4; H, 10.5". | Correct the typographical error to "Found: C, 89.8; H, 10.0" (and analogously for 2). |
+| 6 | Suggestion | §Experimental, lines 49, 51, compounds 1 and 2 | EI-MS data are internally plausible and require no correction per se: for **1** (C9H12) m/z 120 [M]⁺ (5%), 105 (M–CH3, 55%), 91 (100%, tropylium-type C7H7⁺); for **2** (C10H14) 134 [M]⁺ (1%), 119 (M–CH3, 15%), 105 (23%), 91 (100%). Weak M⁺ and dominant m/z 91 are typical of fragmenting polycyclopropanes under EI. However, given the rearranged skeletons, a HRMS value (or at least the molecular-ion confirmation) would strengthen the formula assignment, especially for **2** whose M⁺ is only 1%. [Medium] | Line 49: "120 (5) [M]+, 105 (55), 91 (100)"; line 51: "134 (1) [M]+, 119 (15), 105 (23), 91 (100)". | Consider adding HRMS (or stated exact mass) for compounds 1 and 2 to corroborate C9H12/C10H14. |
+
+## Checks that passed (no findings)
+
+- **Compound 1 ¹H integration:** 2+2+2+2+4 = 12H, matching C9H12 exactly; four distinct 2H cyclopropane multiplets (0.38–0.58) are consistent with diastereotopic Ha/Hb protons on symmetry-equivalent CH2 pairs.
+- **Compound 1 ¹³C count/symmetry:** 5 signals with multiplicities 2C+2C+2C+2C+1C = 9C, fully consistent with the claimed mirror symmetry pairing (1,4), (2,3), (6,7), (8,9) plus unique spiro C(5).
+- **Compound 1 label consistency:** ¹H labels {C(6,7), C(8,9), C(1-4)} and ¹³C labels {C(8,9), C(6,7), C(2,3), C(1,4), C(5)} form a consistent set; compound 2 labels C(1)–C(10) are used consistently across its ¹H and ¹³C lists (C(5) absent from both — see Findings 1–2).
+- **Chemical-shift plausibility:** cyclopropane carbons at 3.9–14.5 ppm and protons at 0.0–0.6 ppm, bridgehead/CH at 18.4–24.9 ppm (¹³C) and 0.7–1.5 ppm (¹H) are appropriate for strained polycyclopropanes; C(3) 23.52 vs C(1) 18.40 in **2** is not anomalous for a non-symmetric trans-fused framework.
+- **Elemental analysis arithmetic:** calculated C/H percentages for both formulas are correct to two decimals; found values are within 0.2% absolute.
+- **Impurity/mixture signs:** no extra resonances or split signals indicative of regio-/stereoisomeric mixtures are listed; identical data would be expected from Methods A and B for **2** (only one data set is given, which is acceptable but see also Finding 1 regarding the incomplete integration).
+
+## Global limitation (stated once)
+
+Schemes 1–3, Figure 1 (the atom-numbering diagram referenced at line 47), and any Supporting Information were not extracted into `document.md`. Consequently, the absolute correctness of the atom-label assignments (which carbon is C(1) vs C(5), etc.) could not be cross-checked against the structural drawings, and the stereochemistry claim in Finding 3 may be supported by material not visible here (e.g., X-ray or 2D NMR in SI). Findings above are based solely on the text-based spectral data in lines 43–51.

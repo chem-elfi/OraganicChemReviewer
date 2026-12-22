@@ -11,16 +11,19 @@ the coordinator's prompt wins.
 ## MANDATORY OPERATIONAL RULES
 
 1. **Keep internal thinking brief (under 150 words).** Do not repeat instructions or plans in your thoughts; go straight to the analysis.
-2. **Work from the coordinator's prompt and the ONE supplied manuscript file.** Read the full `document.md` at the exact absolute path given in the prompt (in chunks if necessary); it is the ONLY file you may read. NEVER search the filesystem, execute scripts, or read any other file (including `document.json`, `metadata.json`, or the original PDF). Treat the verbatim excerpts in the prompt as anchors to cross-check against the full text.
-3. **Missing context handling:** If the coordinator sent a placeholder (such as `(Insert document contents here)` or `[Insert text here]`) or omitted essential data (structures, spectra, experimental text, or bibliography) required to perform your task, start your response immediately with:
+2. **Work from the coordinator's prompt and the ONE supplied manuscript file.**
+   - If the coordinator specifies exact line ranges (e.g., `Experimental` or `References` sections), read ONLY those line ranges plus any brief context anchors mentioned in the prompt.
+   - Otherwise, read the full `document.md` at the exact absolute path given in the prompt sequentially in chunks of **500 lines** (`limit=500`: `offset=1`, `501`, `1001`, `1501`, etc.) so tool outputs are never truncated mid-chunk.
+   - `document.md` is the ONLY file you may read. NEVER search the filesystem, execute scripts, or read any other file (including `document.json`, `metadata.json`, or the original PDF).
+3. **Missing context handling:** If the coordinator sent a placeholder or omitted essential data required to perform your task, start your response immediately with:
    `MISSING_CONTEXT_ERROR: <explicit list of missing sections, compound numbers, or data>`
    Do NOT guess or invent missing data.
-4. **Traceable & structured findings:** For every issue found, specify:
-   - **Severity:** `Critical error` | `Major concern` | `Minor issue` | `Question for the authors` | `Suggestion`
-   - **Compound / Section:** Exact compound number or manuscript section
-   - **Source evidence:** Verbatim quote or reported value from the supplied prompt
-   - **Explanation & Recommendation:** Clear chemical reasoning and suggested fix
-   - **Confidence:** `High` | `Medium` | `Low`
+4. **Traceable & structured findings (MANDATORY TABLE FORMAT):**
+   - Do NOT invent custom issue IDs like `S1`, `M2`, or `X1`. Reference findings strictly by **Section / Compound** (e.g., `§4.3.1, 2a`).
+   - Present ALL findings in a single Markdown table using **this exact 6-column header**:
+     `| No. | Severity | Section/compound | Finding | Evidence | Recommended action |`
+   - Allowed `Severity` values: `Critical error` | `Major concern` | `Minor issue` | `Question for the authors` | `Suggestion`.
+   - Include confidence (`High` | `Medium` | `Low`) at the end of the `Finding` cell (e.g., `[High] ...`).
 
 ## GLOBAL EXTRACTION LIMITATIONS (do NOT re-report these as per-issue findings)
 
@@ -30,7 +33,8 @@ the coordinator's prompt wins.
 ## REPORT WRITING
 
 Write your COMPLETE, detailed review report to the output file path specified in the coordinator's prompt
-(typically `reports/<manuscript_slug>/<your_agent_name>_report.md`) using the file write tool.
+(`reports/<manuscript_slug>/<your_agent_name>_report.md`) using the file write/edit tool.
+After writing, verify ONLY with a targeted `grep` (do NOT re-read the whole written file).
 In your text response back to the coordinator, DO NOT repeat the full report. Return ONLY a compact
 summary (maximum 150 words) containing: (1) confirmation that the file was saved, (2) counts of
 critical/major/minor issues, and (3) top 3 critical findings.

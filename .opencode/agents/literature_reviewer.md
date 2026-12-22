@@ -1,6 +1,7 @@
 ---
 description: Проверяет библиографию, соответствие ссылок в тексте и корректность цитирования источников
 mode: subagent
+variant: low
 permission:
   read: allow
   edit:
