@@ -171,6 +171,20 @@ def main():
     if any(TAG.search(r) for r in final_rows):
         fail(errors, "source tags remain in §8 rows (use --strip-tags)")
 
+    # §11 stated counts must match actual §8 severity counts
+    m = re.search(r"(\d+)\s+items?:\s*(\d+)\s+critical,\s*(\d+)\s+major,\s*(\d+)\s+minor,\s*"
+                  r"(\d+)\s+questions?,\s*(\d+)\s+suggestions?", text, re.I)
+    if not m:
+        fail(errors, "§11 count sentence missing; expected format "
+                     "'N items: a critical, b major, c minor, d questions, e suggestions'")
+    else:
+        actual = tuple([len(final_rows)] + [sevs.count(s) for s in
+                       ("Critical error", "Major concern", "Minor issue",
+                        "Question for the authors", "Suggestion")])
+        stated = tuple(int(g) for g in m.groups())
+        if stated != actual:
+            fail(errors, f"§11 counts {stated} != actual §8 counts {actual}")
+
     # whole-file checks
     if not args.check and not args.dry_run:
         with open(args.path, encoding="utf-8") as f:

@@ -6,7 +6,7 @@
     "metadata_json":  "D:\\OrganicChemReviewer\\workspace\\extracted\\ramazanov2\\metadata.json",
     "source_file":  "D:\\OrganicChemReviewer\\manuscripts\\input\\ramazanov2.docx",
     "source_sha256":  "a00b094de8e1e8d904897ece6f8caec230a0a3c80970ce88f130210910cade6b",
-    "run_utc":  "2026-12-22T14:10:03.4413510Z",
-    "cached":  true,
+    "run_utc":  "2026-12-23T13:02:01.2898123Z",
+    "cached":  false,
     "log_file":  "D:\\OrganicChemReviewer\\logs\\ingest_ramazanov2.log"
 }

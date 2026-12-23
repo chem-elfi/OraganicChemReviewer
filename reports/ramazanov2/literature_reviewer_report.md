@@ -1,24 +1,64 @@
-# Literature Reviewer Report — ramazanov2
+# Literature Reviewer Report — Ramazanov et al., "Unusual rearrangement in the reaction of cyclopropanated cyclopentadienes with Et3Al/CH2I2 in CH2Cl2"
 
-**Manuscript:** Ramazanov I.R., Yaroslavova A.V., Yaubasrov N.R., Dzhemilev U.M., "Unusual rearrangement in the reaction of cyclopropanated cyclopentadienes with Et3Al/CH2I2 in CH2Cl2" (Institute of Petrochemistry and Catalysis, Ufa).
-**Scope:** References section (lines 63–79, entries 1–8), in-text citation anchors (lines 17, 33, 35, 43, 49), author list (line 5). Reviewed without internet access; entries judged only on internal bibliographic elements.
+**File reviewed:** `workspace/extracted/ramazanov2/document.md` (lines 15–51, 63–79)
+**Scope:** In-text citation mapping, reference-list integrity, formatting consistency, author-name consistency, claim-to-reference plausibility (textual inference only; no internet access).
 
-## Summary of citation mapping (no orphans found)
+---
 
-All bracketed in-text numbers map to existing entries, and all 8 entries are cited at least once:
-- [1]: lines 17, 43; [2]: lines 17, 35, 49; [3]: line 17; [4]: line 33; [5]: line 33; [6]: line 49; [7,8]: line 49.
-No skipped, shifted, or uncited reference numbers were detected. Entry formatting (author style "Surname, Initials.", bold year, italic volume, journal abbreviations) is internally consistent across entries 1–8; none of the 8 entries carries a DOI, so DOI presence is at least consistent (see finding 4). Plausibility check: venues match topics (ref 1 EJOC/organometallic carbenoid work; ref 4 Kulinkovich *Chem. Rev.* for cyclopropyl-allyl rearrangement of cyclopropanols; refs 5–6 JACS for cation–cyclopropane interactions and diene/spiro synthesis; refs 7–8 for fulvene preparation), and volumes/years are internally consistent (e.g., *Russ. Chem. Bull.* 67 = 2018; *Chem. Rev.* 103 = 2003; EJOC volume-year "2017, 2017").
+## 1. Citation-numbering audit
 
-## Findings
+Every in-text bracket citation was grep-verified and mapped against the 8 numbered reference entries (lines 65–79):
+
+| Ref | In-text locations (verbatim-verified) | Maps to entry? |
+|-----|----------------------------------------|----------------|
+| [1] | line 17 ("...cyclopropylmethyl-cyclobutyl rearrangement.[1]"), line 43 ("According to our previous paper,[1]") | Yes (ref 1) |
+| [2] | line 17 ("cyclopropanation of fulvenes,[2]"), line 35 ("substituted fulvenes[2] **3a-e**"), line 49 ("method described previously.[2]") | Yes (ref 2) |
+| [3] | line 17 ("...in addition to the cyclopropanation product.[3]") | Yes (ref 3) |
+| [4] | line 33 ("...well known for cyclopropanols,[4]") | Yes (ref 4) |
+| [5] | line 33 ("...than does the phenyl group.[5]") | Yes (ref 5) |
+| [6] | line 49 ("...in the presence of sodium amide.[6]") | Yes (ref 6) |
+| [7] | line 49 ("...according to known methods.[7,8]") | Yes (ref 7) |
+| [8] | line 49 ("...according to known methods.[7,8]") | Yes (ref 8) |
+
+**Result:** No gaps, no uncited entries, no duplicate entries, no skipped/shifted numbers. Order of first appearance (1 → 2 → 3 → 4 → 5 → 6 → 7,8) is sequential and consistent with a numbered citation convention. Note the other bracketed numbers in the document (e.g., "Spiro[2.4]hepta-4,6-diene", MS "105 (55)") are chemical nomenclature, not citations, and were correctly excluded.
+
+## 2. Reference 3 ("Unpublished results")
+
+Ref 3 is cited exactly once, at line 17, for the observation of a minor rearrangement product that motivated the whole study. Citing unpublished observations is acceptable practice, but the entry gives no attribution of whose results they are. See findings F2/F3 below.
+
+## 3. Claim-to-reference plausibility (textual inference only)
+
+- **Ref [1] ↔ NBO charges (line 43):** The claim "the NBO charge of the metal atom decreases in the following order: Me2Al(+)*ClCH2Cl (+1.91 au) > MeMg(+)*Me2O (+1.57 au) > MeZn(+)*Me2O (+1.43 au)" is attributed to "our previous paper,[1]" — a Ramazanov/Dzhemilev/de Meijere *Eur. J. Org. Chem.* 2017 paper on aluminum carbenoid chemistry, consistent authorship and topic. Plausible; the numeric values cannot be checked from the supplied text (see §10).
+- **Ref [2] ↔ fulvenes 3a–e and preps of 4e / 4a+4a′ (lines 17, 35, 49):** Ref 2 (Ramazanov et al., *Russ. Chem. Bull.* 2018) is repeatedly and consistently attributed by the authors as their prior work on fulvene cyclopropanation and specific preparations. Consistent usage across Introduction and Experimental.
+- **Ref [4] ↔ cyclopropanol rearrangements (line 33):** "the cyclopropyl–allyl rearrangement by itself is well known for cyclopropanols,[4]" — Kulinkovich, *Chem. Rev.* 2003 is the authoritative review on cyclopropanol (Kulinkovich-type) chemistry; attribution is plausible.
+- **Ref [5] ↔ cyclopropane vs phenyl cation stabilization (line 33):** Deno et al., *J. Am. Chem. Soc.* 1965 — a classic carbenium-ion study; attribution plausible.
+- **Ref [6] ↔ spiropentane/spiro[2.4]hepta-4,6-diene prep (line 49):** "cyclopentadiene with 1,2-dibromoethane in the presence of sodium amide.[6]" attributed to Wilcox & Craig, *J. Am. Chem. Soc.* 1961 — consistent authorship/topic era for spiropentane chemistry; cannot verify content (see §10).
+- **Refs [7,8] ↔ fulvene synthesis (line 49):** Coskun/Erden (*Tetrahedron* 2011) and Olah/Prakash/Liang (*J. Org. Chem.* 1977) as known fulvene methodology sources — plausible pairing.
+
+No mismatches detectable from internal evidence.
+
+## 4. Findings
 
 | No. | Severity | Section/compound | Finding | Evidence | Recommended action |
-|---|---|---|---|---|---|
-| 1 | Minor issue | §References, 3 / §Introduction, line 17 | Reference 3 ("Unpublished results") is cited in-text for the initial observation of the minor rearrangement product but is formatted inconsistently with all other entries: no authors, no year, no source, while entries 1–8 otherwise follow a uniform author–journal–year style. Citing "Unpublished results" as a numbered reference is acceptable practice only when clearly attributed to the authors' own ongoing work; as printed it is indistinguishable from a sourceless entry. [High] | Line 69: "(3) Unpublished results." Cited at line 17: "…a presumable rearrangement product was formed in minor amounts …[3]". Compare uniform format of entries 1, 2, 4–8. | Either fold the statement into the text (e.g., "…as observed earlier in our group (unpublished)"), or format the entry as "(3) Ramazanov, I. R.; Yaroslavova, A. V.; Dzhemilev, U. M., unpublished results, 201x" with responsible authors and year. |
-| 2 | Minor issue | §Title/author list, line 5 vs §References, 2 | Co-author surname spelled inconsistently between the author list and self-citation: "Yaubasrov N.R." (line 5) vs "Yaubasarov, N. R." (entry 2). One of the two spellings is wrong; the other authors (Ramazanov, Yaroslavova, Dzhemilev) match exactly between line 5 and entries 1–2. [High] | Line 5: "Yaubasrov N.R."; line 67: "Yaubasarov, N. R." | Verify the correct spelling with the co-author and harmonize line 5 and reference 2 (also check the original publication of ref 2). |
-| 3 | Question for the authors | §Introduction, lines 15–17; §Results, line 33 | Priority/novelty claims rest on very thin citation coverage from the 8 available entries. Line 17 claims the rearrangement was "the first example of ring opening in the non-activated spiropentanes under the action of non-transition metal salt", supported only by the self-citation [1]; line 33 states cleavage of unactivated *bis*-cyclopropanes by aluminum halides "was not known before" with no citation. In addition, the Et3Al/CH2I2 aluminum-carbenoid reagent itself — the central methodology of the paper — is nowhere cited, and "cyclopropyl–allyl rearrangement … well known for cyclopropanols,[4]" is supported only by one review, with no citation for related rearrangement chemistry (e.g., other metal-promoted cyclopropyl-allyl/cyclopropylmethyl systems). Coverage may be adequate for a short communication, but the authors should confirm no key prior art was omitted. [Medium] | Line 17 ("first example … [1]"); line 33 ("was not known before", "[4]", "[5]"); no citation anywhere for Et3Al/CH2I2 carbenoid chemistry; only 8 references total. | Confirm that the "first example" statements were checked against a comprehensive literature search, and consider adding citations for the Et3Al/CH2I2 carbenoid reagent and for related cyclopropyl-allyl rearrangement precedents. |
-| 4 | Suggestion | §References, 1–8 | No entry includes a DOI, whereas entries 1 and 2 (2017/2018, *Eur. J. Org. Chem.*, *Russ. Chem. Bull.*) would be expected to carry DOIs in modern ACS-style reference lists. Since the omission is uniform, this is a style-consistency suggestion rather than an inconsistency. [High] | Lines 65–79: no DOIs present in any entry. | If the target journal requires DOIs, add them to entries 1–8 uniformly; otherwise leave as is for internal consistency. |
-| 5 | Suggestion | §References, 1–8 | Minor style consistency point: entry 1 uses the particle "de Meijere, A." with lowercase "de" while other entries list surnames plainly — this is correct practice, but the journal-abbreviation style should be double-checked against the target journal's house style for *Russ. Chem. Bull.* and *Tetrahedron* (fully consistent as printed; noted only for final proofing). [Low] | Line 65: "de Meijere, A."; entries use italicized abbreviated journals throughout. | No change needed unless the journal style guide requires otherwise. |
+|-----|----------|------------------|---------|----------|--------------------|
+| F1 | Minor issue | Title / Ref 2 | Author-name inconsistency: third author is "Yaubasrov N.R." in the title block but "Yaubasarov, N. R." in reference 2 (extra "ar"). One spelling is wrong; likely a typographical error in the title block. [High] | Line 5: "Yaroslavova A.V., Yaubasrov N.R., Dzhemilev U.M." vs line 67: "Yaubasarov, N. R." | Reconcile the spelling with the author's preferred form (the reference-list form "Yaubasarov" matches the cited paper; correct the title if so). |
+| F2 | Minor issue | Ref 3 (cited line 17) | Ref 3 is given only as "Unpublished results" with no attribution of ownership. For a claim that motivated the study, readers cannot tell whether this is the authors' own preliminary data or third-party work. [High] | Line 69: "(3)\tUnpublished results."; line 17: "...a presumable rearrangement product was formed in minor amounts in addition to the cyclopropanation product.[3]" | If these are the authors' own data, state e.g. "unpublished results of the present authors" or "I. R. Ramazanov, unpublished results"; otherwise identify the source. |
+| F3 | Question for the authors | Introduction (line 17), Results (line 33) | Two self-scoped priority/novelty claims are stated without supporting citation or literature-survey basis: "the rearrangement represented the first example of ring opening in the non-activated spiropentanes under the action of non-transition metal salt" and "cleavage of the carbon–carbon bond in unactivated *bis*-cyclopropanes on treatment with aluminum halides was not known before." [Medium] | Line 17: "since the rearrangement represented the first example of ring opening in the non-activated spiropentanes under the action of non-transition metal salt"; line 33: "cleavage of the carbon–carbon bond in unactivated *bis*-cyclopropanes on treatment with aluminum halides was not known before" | Confirm a systematic literature search underlies both "first example"/"not known before" claims, or soften the wording. |
+| F4 | Question for the authors | Ref 1 (line 43) | Ref 1's volume is given as "2017, *2017*" (year repeated). This is in fact the standard *Eur. J. Org. Chem.* convention (volume = year), so it is very likely CORRECT; flagged only so the authors/editor can confirm and avoid a mistaken "correction". [Low] | Line 65: "*European J. Org. Chem.* **2017**, *2017*, 7060–7067" | No change expected; verify against the published article to preempt reviewer/editor doubt. |
+| F5 | Suggestion | Ref 7 (line 77) | Turkish diacritic present ("Coşkun") but the corresponding in-text/keyword usage cannot be cross-checked; ensure diacritics render correctly in the final typeset PDF, since such characters are common sources of encoding damage in production. [Low] | Line 77: "Coşkun, N.; Erden, I. *Tetrahedron* **2011**, *67*, 8607–8614." | Verify correct rendering of "Coşkun" in the production PDF. |
 
-## Global limitation (stated once)
+### Formatting-consistency assessment (no finding required)
+All 8 entries follow a consistent style: authors "Surname, I. R.", italic journal abbreviation, bold year, italic volume, en-dash page range (e.g., "*Russ. Chem. Bull.* **2018**, *67*, 479–484"; "*Chem. Rev.* **2003**, *103*, 2597–2632"). "Ramazanov, I. R." is spelled consistently in refs 1 and 2 and matches the title author "Ramazanov I.R.". "Olah, G. A." is the correct standard spelling (not an anomaly). Ref 6 author format "Wilcox, C. F.; Craig, R. R." is internally consistent with the style of the other entries. No missing authors/years/journals/pages detected in any entry.
 
-PDF→Markdown conversion stripped margin line numbers, left bold-markup noise (asterisks around subscripts), and dropped Schemes 1–3 graphics (`<!-- image -->` at lines 25, 31, 39), Figure 1, and the Supporting Information; reference-list layout artifacts (line breaks/spacing) may likewise be conversion noise. These artifacts were not treated as manuscript errors, and all bibliographic judgments above rest solely on verifiable textual elements. Entries were assessed without web access, so page/volume/author details could not be externally verified; no impossible years, volume mismatches, or journal/topic anomalies were detected internally.
+## 5. Retracted / non-claims
+
+- **Ref 1 "volume 2017 repeated":** initially suspected anomaly, retracted as an error — *Eur. J. Org. Chem.* legitimately uses the year as the volume number; retained only as confirmation question F4.
+- **Ref 8 "Olah" spelling:** not an error; "Olah" is the correct spelling of the author's name.
+- **Bold segments in "Et****3****Al", "spiro[4.1.0.0****2,4****]" and similar:** known conversion artifacts (superscript formulas split into bold segments), excluded per global limitations.
+
+## 6. Global limitations (stated once)
+
+Schemes 1–3, Figure 1, and any Supporting Information are not present in `document.md`, and internet access was prohibited. Therefore the actual content of refs 1, 2, 5, 6, 7, 8 (NBO values, specific prep procedures, mechanistic support) could not be verified beyond internal consistency and textual plausibility; all claim-to-reference judgments above are limited accordingly.
+
+---
+*Summary: 0 critical, 0 major, 2 minor, 2 questions, 1 suggestion. Citation mapping is otherwise fully consistent.*
